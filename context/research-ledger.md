@@ -217,6 +217,7 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - deliverable · priority: 02 Research/Daily Study/Daily Study 2026-12-18.md · high.
 - dependencies / handoff targets: yt-improver, Editorial.
 - status: done 2026-12-18 · 5 Shorts frame-reviewed (real frame access), 6 new techniques T-0023..T-0028 + evidence log, template made; audio/smoothness not measured
+- gap closed 2026-12-18 (fps + loudness measured; layer balance and stutter not measurable without playback): see Daily Study 2026-12-18 section 'Gaps closed' (R-20261218-09)
 
 ### R-20261218-03: Reference channel visual analysis and VIBEANIMATIONS visual bible
 - question / decision it feeds: owner directive 2026-12-18 - visual research and animation reference library; mascot originality check vs Banana Explains.
@@ -227,6 +228,7 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - deliverable · priority: 15 Reference Library/Visual Reference/ (10 notes) · high.
 - dependencies / handoff targets: fh-blender character prototype; QA checklist.
 - status: done 2026-12-18 · 10 notes written in 15 Reference Library/Visual Reference; Banana Explains feed+thumbnails checked (no video playback, no browser pane); locked scientist not a copy, boy-mascot as briefed is too close unless redesigned per note 01; Simply Sticks and Life Noggin feed not verified
+- gap closed 2026-12-18 (Life Noggin verified, Simply Sticks located but ambiguous/tiny): see 02 Animation Reference Channel Database section 'Gaps closed' (R-20261218-09)
 
 ### R-20261218-04: Analytics collection and proactive monitoring
 - question / decision it feeds: owner directive 2026-12-18 - real performance data, monitoring with severity levels.
@@ -246,4 +248,94 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: none.
 - deliverable · priority: 07 Quality Assurance/Pipeline Fixes 2026-12-18.md (round 2 section) · high.
 - dependencies / handoff targets: yt-mascot-qa review; next video build.
-- status: open
+- status: in progress 2026-12-18 · look done (scientist_v3_contact.png, Jarvis 6/6 pass, Round 3 (Opus) in Pipeline Fixes); remaining: full-build wiring + full-length test render + gates
+
+### R-20261218-06: Best times to post on YouTube Shorts, Instagram Reels, TikTok
+- question / decision it feeds: owner directive 2026-12-18 - posting schedule per platform, stored in the vault database.
+- lead: jr-game-systems-progression (Content Strategy and Calendar) · supporting: none
+- scope owned: published posting-time studies (platform docs, Sprout Social / Hootsuite / Buffer / Later style datasets), audience time zone, how to replace general data with our own analytics. excluded: entering credentials, changing any account setting.
+- prior research checked: vault grep "best time to post" / "posting time": none found; 08 Analytics/Analytics Infrastructure.md (own data not yet available).
+- sources already claimed: none.
+- deliverable · priority: 08 Analytics/Posting Times.md + `posting_times` rows (frontmatter) · high.
+- dependencies / handoff targets: yt-publish-prep, Content Strategy calendar.
+- status: done 2026-12-18 · [[Posting Times]] · result: sources disagree (low confidence); starting schedules set per platform, own analytics to replace
+
+### R-20261218-07: VP-0017 fact sheet: How deep is the ocean really (Challenger Deep)
+- question / decision it feeds: next video VP-0017 (owner 2026-12-18 "start running new YouTube videos").
+- lead: fh-plants (Geography, Incredible Places) · supporting: none
+- scope owned: every measurement of Challenger Deep (method, year, value, error bar), sources read in full, disputes labelled, 3-5 scale comparisons. excluded: script, visuals.
+- prior research checked: idea note "How Deep Is the Ocean Really"; R-20261216-13 teardown; PILOT Deepest Hole script (different topic, no overlap).
+- sources already claimed: NOAA repository noaa/33477, NOAA PMEL mooring page (listed in idea note, not yet read in full).
+- deliverable · priority: 02 Research/Findings/R-20261218-07 fh-plants.md · high.
+- dependencies / handoff targets: cv-design script, fh-eggs final re-check.
+- status: stopped 2026-12-18 · owner pivot to niche topics (heavily covered: 50M-view competitors); idea kept as proposed
+
+### R-20261218-08: VP-0018 fact sheet: every building that was ever the tallest in the world
+- question / decision it feeds: second new video VP-0018.
+- lead: jr-rarity-collection (Records desk) · supporting: none
+- scope owned: the chain of tallest-building record holders, heights, years, definitions (architectural top vs tip vs structure), disputes. excluded: script, visuals.
+- prior research checked: idea note "Every Building That Was Ever the Tallest in the World"; vault grep "tallest building": none beyond the idea note.
+- sources already claimed: none.
+- deliverable · priority: 02 Research/Findings/R-20261218-08 jr-rarity-collection.md · high.
+- dependencies / handoff targets: cv-design script.
+- status: cancelled 2026-12-18 · owner pivot to niche topics (tallest-building chain is heavily covered)
+
+### R-20261218-10: Niche topic discovery (under-covered stories, same format)
+- question / decision it feeds: owner directive 2026-12-18 - "use niche topics ... find things that some people haven't made a video on"; picks VP-0017 and VP-0018.
+- lead: jr-roblox-market-intel (Niche and Competitor Mapping) · supporting: none
+- scope owned: 25+ candidate topics in channel categories (history, facts, records, science, places, grounded hypotheticals), each checked for existing YouTube coverage, source reliability, visual feasibility; top 8 written as idea notes. excluded: scripts, fact sheets.
+- prior research checked: 03 Video Ideas (all), R-20261216-13 teardown, R-20261216-15 launch ideas, VP-0002..VP-0016 topics (avoid repeats).
+- sources already claimed: none.
+- deliverable · priority: 02 Research/Niche Topic Scan 2026-12-18.md + idea notes in 03 Video Ideas · high.
+- dependencies / handoff targets: Jarvis picks VP-0017/18; desk fact sheets.
+- status: done 2026-12-18 · 35 candidates scanned, top 8 idea notes written; recommend VP-0017 Mauna Loa 1935 bombing (history) and VP-0018 Inchindown longest echo (records); view counts not visible to search tool
+
+### R-20261218-09: Close research gaps from R-20261218-02 and -03
+- question / decision it feeds: finish packages marked with gaps.
+- lead: fh-researcher · supporting: none
+- scope owned: verify Simply Sticks and Life Noggin feeds (R-03 gap); measure audio and motion smoothness for the 5 Shorts in Daily Study 2026-12-18 (R-02 gap). excluded: new channels.
+- prior research checked: Daily Study 2026-12-18; 15 Reference Library/Visual Reference notes.
+- sources already claimed: the 5 Shorts already in Daily Study 2026-12-18.
+- deliverable · priority: append "Gaps closed" sections to those notes · medium.
+- dependencies / handoff targets: yt-improver.
+- status: done 2026-12-18 · Life Noggin verified (blocky Blocko, not white figure), 4 small Simply Sticks channels found, fps+loudness measured for 5 Shorts; music/voice balance and stutter still need live listen
+
+### R-20261218-11: VP-0017 fact sheet: Mauna Loa 1935 lava bombing
+- question / decision it feeds: VP-0017 script (niche pick from R-20261218-10).
+- lead: fh-events (Unusual Events desk) · supporting: none
+- scope owned: what happened Dec 1935 (Patton-era Army Air Corps bombing, Jaggar's request), dates, aircraft, bombs, outcome and the dispute over whether it worked, 1942 repeat; archival photo licences (USGS/NPS public domain). excluded: script.
+- prior research checked: Niche Topic Scan 2026-12-18; idea note Mauna Loa 1935 - The Army Bombed a Lava Flow.
+- sources already claimed: those listed in the idea note.
+- deliverable · priority: 02 Research/Findings/R-20261218-11 fh-events.md · high.
+- dependencies / handoff targets: cv-design script; fh-eggs re-check.
+- status: done 2026-12-18 · fact sheet complete: 27 Dec 1935, 10 Keystone biplanes, 20 demolition + 20 pointer bombs, effect disputed, 1942 repeat (16 bombs, no effect); one PD photo (USGS 70023)
+
+### R-20261218-12: VP-0018 fact sheet: Inchindown longest echo
+- question / decision it feeds: VP-0018 script (niche pick from R-20261218-10).
+- lead: jr-rarity-collection (Records desk) · supporting: none
+- scope owned: Inchindown tanks (size, history, WWII fuel depot), the 2014 Trevor Cox measurement, Guinness 75 s vs Physics Today 112 s explained, why the echo lasts so long (physics). excluded: script.
+- prior research checked: Niche Topic Scan 2026-12-18; idea note The Longest Echo in the World - Inchindown.
+- sources already claimed: Guinness record page, Physics Today article (read by R-20261218-10).
+- deliverable · priority: 02 Research/Findings/R-20261218-12 jr-rarity-collection.md · high.
+- dependencies / handoff targets: cv-design script; fh-eggs re-check.
+- status: done 2026-12-18 · GWR 75 s is broadband; 112 s is the 125 Hz band only; JASA letter read via summary only
+
+### R-20261218-13: VP-0017 + VP-0018 narration (Kokoro VO)
+- question / decision it feeds: pipeline step 12 for VP-0017 and VP-0018.
+- lead: jr-audio-identity · supporting: none
+- scope owned: render both narrations with the house Kokoro voice, measure length and loudness. excluded: music, SFX, mix.
+- prior research checked: VP-0015 VO settings and the existing Kokoro pipeline in _pipeline (no new research needed).
+- sources already claimed: none.
+- deliverable · priority: WAV per VP in Videos\YouTube Media\VP-0017 / VP-0018 folders + length noted in each VP note · high.
+- dependencies / handoff targets: fh-sound mix, fh-fsx edit.
+- status: done 2026-12-18 · VP-0017 45.38 s (-23.1 LUFS), VP-0018 44.63 s (-21.9 LUFS)
+
+### R-20261218-14: VP-0017 + VP-0018 sound (music bed, SFX, mix preview)
+- question / decision it feeds: pipeline step 13 for VP-0017 and VP-0018.
+- lead: fh-sound · supporting: none
+- scope owned: fit storyboard timings to VO timing.json, license-safe music bed + SFX, mixed preview at -14 LUFS. excluded: video render.
+- prior research checked: VP-0015 sound/mix settings, asset and license registry, R-20261218-13 VO outputs.
+- sources already claimed: none.
+- deliverable · priority: stems + mix per VP in Videos\YouTube Media\VP-00xx\audio\, Step 13 section in each VP note · high.
+- dependencies / handoff targets: fh-fsx edit, qa-sync-delivery.
+- status: in progress 2026-12-18
