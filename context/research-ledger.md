@@ -338,4 +338,65 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: none.
 - deliverable · priority: stems + mix per VP in Videos\YouTube Media\VP-00xx\audio\, Step 13 section in each VP note · high.
 - dependencies / handoff targets: fh-fsx edit, qa-sync-delivery.
-- status: in progress 2026-12-18
+- status: done 2026-12-18 · VP-0017 -14.0 LUFS / -1.6 dBTP, VP-0018 -14.0 LUFS / -1.7 dBTP (ebur128)
+
+### R-20261218-15: VP-0019 + VP-0022 fact sheets: oldest recorded voice (1860 phonautograph) and the elephant on the frozen Thames
+- question / decision it feeds: pipeline steps 4-5 for VP-0019 (Thu 2026-12-24 slot) and VP-0022 (Fri 2026-12-25 slot).
+- lead: fh-events · supporting: none
+- scope owned: high-confidence fact sheet per topic (primary/institutional sources, dates, disputed points labelled), plus a YouTube coverage re-check. excluded: script, visuals.
+- prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10) and the two idea notes in 03 Video Ideas; Source Index has no prior sheet on either.
+- sources already claimed: whatever the scan lists in the idea notes (re-verify, don't copy).
+- deliverable · priority: 02 Research/Findings/R-20261218-15 fh-events.md · high.
+- dependencies / handoff targets: cv-design (steps 6-9).
+- status: done 2026-12-18 · [[R-20261218-15 fh-events]] · result: VP-0019 GO with title change ("oldest voice ever recorded" disputed by 1857 trace; use "oldest you can play back"); VP-0022 DROP recommended (elephant has no primary source; Andrews 1887 full text has none; fair itself verified)
+
+### R-20261218-16: VP-0020 fact sheet: longest lightning bolt ever recorded (WMO megaflash records)
+- question / decision it feeds: pipeline steps 4-5 for VP-0020 (Thu 2026-12-24 slot).
+- lead: jr-rarity-collection · supporting: none
+- scope owned: record values, dates, places, measuring method, WMO certification wording; official vs unofficial labelled. excluded: script, visuals.
+- prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10), idea note "The Longest Lightning Bolt Ever Recorded"; Source Index entry from the scan.
+- sources already claimed: scan's WMO links (re-verify).
+- deliverable · priority: 02 Research/Findings/R-20261218-16 jr-rarity-collection.md · high.
+- dependencies / handoff targets: cv-design.
+- status: done 2026-12-18 (jr-rarity-collection; 14 claims, see Findings file)
+
+### R-20261218-18: VP-0020 narration (Kokoro VO)
+- question / decision it feeds: pipeline step 12 for VP-0020.
+- lead: jr-audio-identity · supporting: none
+- scope owned: Kokoro am_michael VO + timing.json from the VP-0020 script, VP-0015/VP-0017 voice chain. excluded: music, mix.
+- prior research checked: R-20261218-13 (VP-0017/0018 VO settings, vo_gen_vp1718.py).
+- sources already claimed: none.
+- deliverable · priority: Videos\YouTube Media\VP-0020\audio\ + Step 12 section in the VP note · high.
+- dependencies / handoff targets: fh-sound.
+- status: started 2026-12-18 (foreman)
+
+### R-20261218-19: VP-0023 fact sheet: Einstein's tea leaf paradox
+- question / decision it feeds: pipeline steps 4-5 for VP-0023 (Fri 2026-12-25 6 PM ET, replaces dropped VP-0022).
+- lead: jr-creature-motion-ai (science desk) · supporting: none
+- scope owned: Einstein 1926 paper, secondary flow explanation, river meanders link, real-world uses; disputed points labelled. excluded: script.
+- prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10), idea note "Einsteins Tea Leaf Paradox".
+- sources already claimed: scan's links (re-verify).
+- deliverable · priority: 02 Research/Findings/R-20261218-19 jr-creature-motion-ai.md · high.
+- dependencies / handoff targets: cv-design.
+- status: started 2026-12-18 (foreman)
+
+### R-20261218-20: Niche topic scan #2 (refill idea pool)
+- question / decision it feeds: topic pool for slots after 2026-12-25 (only 2 unused niche ideas left after VP-0019..0023).
+- lead: jr-roblox-market-intel · supporting: none
+- scope owned: 25+ candidates, coverage check, 6-8 new idea notes with niche evidence; same format as Niche Topic Scan 2026-12-18. excluded: fact sheets.
+- prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10), all 03 Video Ideas notes, published VP list (avoid repeats).
+- sources already claimed: none.
+- deliverable · priority: 02 Research/Niche Topic Scan 2026-12-18 b.md + idea notes · medium.
+- dependencies / handoff targets: Jarvis (topic picks).
+- status: started 2026-12-18 (foreman)
+
+### R-20261218-17: VP-0021 fact sheet: the clock nobody has wound since 1864
+- question / decision it feeds: pipeline steps 4-5 for VP-0021 (Fri 2026-12-25 slot).
+- lead: jr-creature-motion-ai (science desk) · supporting: none
+- scope owned: what the clock is, how it runs, dates, stops/interruptions, institutional sources; disputed points labelled. excluded: script, visuals.
+- prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10), idea note "The Clock Nobody Has Wound Since 1864".
+- sources already claimed: scan's links (re-verify).
+- deliverable · priority: 02 Research/Findings/R-20261218-17 jr-creature-motion-ai.md · high.
+- dependencies / handoff targets: cv-design.
+- status: done 2026-12-18 (jr-creature-motion-ai; 14 claims, see Findings file; Otago/Te Ara pages 403 to fetch, snippet-only)
+
