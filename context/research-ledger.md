@@ -248,7 +248,7 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: none.
 - deliverable · priority: 07 Quality Assurance/Pipeline Fixes 2026-12-18.md (round 2 section) · high.
 - dependencies / handoff targets: yt-mascot-qa review; next video build.
-- status: in progress 2026-12-18 · look done (scientist_v3_contact.png, Jarvis 6/6 pass, Round 3 (Opus) in Pipeline Fixes); remaining: full-build wiring + full-length test render + gates
+- status: cancelled 2026-12-18 by owner ("Don't continue building the scientist anymore") · look done (scientist_v3_contact.png, Jarvis 6/6 pass, Round 3 (Opus) in Pipeline Fixes); remaining: full-build wiring + full-length test render + gates
 
 ### R-20261218-06: Best times to post on YouTube Shorts, Instagram Reels, TikTok
 - question / decision it feeds: owner directive 2026-12-18 - posting schedule per platform, stored in the vault database.
@@ -368,7 +368,7 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: none.
 - deliverable · priority: Videos\YouTube Media\VP-0020\audio\ + Step 12 section in the VP note · high.
 - dependencies / handoff targets: fh-sound.
-- status: started 2026-12-18 (foreman)
+- status: done 2026-12-18 (jr-audio-identity; 41.21 s, -21.6 LUFS, peak -1.9 dBFS; see VP-0020 Step 12 VO)
 
 ### R-20261218-19: VP-0023 fact sheet: Einstein's tea leaf paradox
 - question / decision it feeds: pipeline steps 4-5 for VP-0023 (Fri 2026-12-25 6 PM ET, replaces dropped VP-0022).
@@ -378,7 +378,7 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: scan's links (re-verify).
 - deliverable · priority: 02 Research/Findings/R-20261218-19 jr-creature-motion-ai.md · high.
 - dependencies / handoff targets: cv-design.
-- status: started 2026-12-18 (foreman)
+- status: done 2026-12-18 (jr-creature-motion-ai): 14 claims, see Findings/R-20261218-19 jr-creature-motion-ai.md
 
 ### R-20261218-20: Niche topic scan #2 (refill idea pool)
 - question / decision it feeds: topic pool for slots after 2026-12-25 (only 2 unused niche ideas left after VP-0019..0023).
@@ -387,8 +387,18 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - prior research checked: Niche Topic Scan 2026-12-18 (R-20261218-10), all 03 Video Ideas notes, published VP list (avoid repeats).
 - sources already claimed: none.
 - deliverable · priority: 02 Research/Niche Topic Scan 2026-12-18 b.md + idea notes · medium.
+- status: BLOCKED 2026-12-18 ~17:20 ET. The agent stalled on a PowerShell permission prompt during the unattended foreman run and was stopped with nothing saved. Re-run next shift (top priority: only 1 unused niche idea left).
 - dependencies / handoff targets: Jarvis (topic picks).
-- status: started 2026-12-18 (foreman)
+
+### R-20261218-21: VP-0020 sound (storyboard retime, music bed, SFX, mix preview)
+- question / decision it feeds: pipeline step 13 for VP-0020.
+- lead: fh-sound · supporting: none
+- scope owned: retime storyboard to VO timing.json (cuts removed lines), license-safe procedural music + physical SFX, mix at -14 LUFS. excluded: render.
+- prior research checked: R-20261218-14 (VP-0017/0018 sound, sound_gen_vp1718.py), R-20261218-18 VO outputs.
+- sources already claimed: none.
+- deliverable · priority: Videos\YouTube Media\VP-0020\audio\ stems + mix, Step 13 section in VP note · high.
+- dependencies / handoff targets: cv-anim build, qa-sync-delivery.
+- status: done 2026-12-18 · VP-0020 -14.0 LUFS / -1.6 dBTP (ebur128), voice margin 21.4 dB worst (23.0 over bed), closest SFX to cut 0.15 s, 41.21 s; sound_gen_vp20.py
 
 ### R-20261218-17: VP-0021 fact sheet: the clock nobody has wound since 1864
 - question / decision it feeds: pipeline steps 4-5 for VP-0021 (Fri 2026-12-25 slot).
@@ -400,3 +410,55 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - dependencies / handoff targets: cv-design.
 - status: done 2026-12-18 (jr-creature-motion-ai; 14 claims, see Findings file; Otago/Te Ara pages 403 to fetch, snippet-only)
 
+
+
+
+### R-20261218-22: VO + sound for VP-0019, VP-0021, VP-0023
+- question / decision it feeds: pipeline steps 12-13 for the next three videos.
+- lead: fh-sound · supporting: none
+- scope owned: Kokoro am_michael narration (same chain as vo_gen_vp20.py), fit storyboard to timing.json, procedural bed + SFX (sound_gen_vp20.py chain), mix -14 LUFS / TP <= -1.5. excluded: video render.
+- prior research checked: R-20261218-13, R-20261218-14 outputs; VP-0020 audio pass.
+- sources already claimed: none.
+- deliverable · priority: VP-00xx\audio\ mix + timing per VP; Step 12/13 sections · high.
+- dependencies / handoff targets: video builders.
+- status: done 2026-12-18
+
+### R-20261218-23: Cover frames + platform thumbnails for VP-0017, VP-0018, VP-0020
+- question / decision it feeds: packaging (pipeline thumbnail step) for the next uploads on YouTube, Instagram, TikTok.
+- lead: fh-ui · supporting: none
+- scope owned: 1080x1920 cover frame per VP from the title/thumbnail concept in each note, mobile-legible text, Reels 4:5 grid-safe crop check. excluded: editing the videos.
+- prior research checked: each VP note's thumbnail concept; latest Improvement Brief; VP-0015 cover.
+- sources already claimed: none.
+- deliverable · priority: VP-00xx\cover\ PNGs + note section · high.
+- dependencies / handoff targets: yt-publish-prep.
+- status: done 2026-12-18
+
+### R-20261218-24: Niche topic scan round 2
+- question / decision it feeds: idea buffer (only 1 unused niche idea left; R-20 stopped with nothing saved).
+- lead: jr-roblox-market-intel · supporting: none
+- scope owned: 20+ new niche candidates in channel lanes (history, facts, records, science, places, grounded hypotheticals) with low top-10 coverage, primary-source availability check, 6 best as idea notes. excluded: topics already in 03 Video Ideas or 06 Video Projects.
+- prior research checked: 02 Research/Niche Topic Scan 2026-12-18.md; R-20261218-10, R-20261218-20.
+- sources already claimed: none.
+- deliverable · priority: 02 Research/Niche Topic Scan 2026-12-18 round 2.md + idea notes · medium.
+- dependencies / handoff targets: foreman / cv-design.
+- status: done 2026-12-18
+
+### R-20261218-25: Pre-publish fact re-check VP-0017, VP-0018, VP-0020
+- question / decision it feeds: pipeline fact gate before publishing (scripts, on-screen text, publish packages).
+- lead: fh-eggs · supporting: none
+- scope owned: every claim in script, storyboard on-screen text, publish package copy and cover text of the 3 VPs; specifically confirm the 321 km (2007) superseded record against a WMO primary page. excluded: new research.
+- prior research checked: R-20261218-11, R-20261218-12, R-20261218-16 fact sheets.
+- sources already claimed: those fact sheets' sources.
+- deliverable · priority: "Fact re-check" section per VP note with PASS/FIX per claim · high.
+- dependencies / handoff targets: Jarvis publish decision.
+- status: done 2026-12-18
+
+### R-20261218-26: VO v2 re-record for R-25 fact fixes (VP-0017, VP-0018)
+- question / decision it feeds: fact gate GATE FIX items that change narration.
+- lead: fh-sound · supporting: none
+- scope owned: apply R-25 FIX wording to scripts (VP-0017 L9; VP-0018 L4, L6 cut, L8, L9), re-generate VO with vo_gen_vp1718.py chain, re-mix with sound_gen_vp1718.py chain, write *_v2 files without overwriting v1. excluded: video render.
+- prior research checked: R-20261218-25 fact re-check sections; R-20261218-13/14 outputs.
+- sources already claimed: R-25 sources.
+- deliverable · priority: VP-00xx_mix_v2.wav + timing_v2.json + fitted storyboard v2 · urgent.
+- dependencies / handoff targets: VP-0017 and VP-0018 builders.
+- status: in progress 2026-12-18
