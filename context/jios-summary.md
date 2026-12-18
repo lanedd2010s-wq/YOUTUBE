@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T15:03:36 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T15:06:22 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
@@ -27,7 +27,7 @@ Local state generated: 2026-12-18T15:03:36 (schema 3). Snapshot, may be stale; t
 |---|---|---|---|---|
 | Executive Office | jarvis | 0 | 0 | 0 |
 | Research | jr-research-coordinator | 8 | 0 | 0 |
-| YouTube Intelligence & Strategy | fh-researcher | 6 | 0 | 0 |
+| YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
 | Visual Production | jr-creature-art-direction | 9 | 2 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
@@ -36,8 +36,7 @@ Local state generated: 2026-12-18T15:03:36 (schema 3). Snapshot, may be stale; t
 | Technical Infrastructure | cv-dev | 8 | 2 | 0 |
 
 ## Failures not yet verified/completed
-- F-009 Technical Infrastructure / Task T-20261218-002 dead-lettered: TEST failing task (backbone v3) [Open] 2026-12-18 15:03
-- F-010 Technical Infrastructure / Task T-20261218-001 dead-lettered: TEST ok task (backbone v3) [Open] 2026-12-18 15:03
+none open (13 recent logged failures are resolved/verified)
 
 ## Research tasks
 Counts by status: done=14, stopped=7, open=2
@@ -52,4 +51,3 @@ Counts by status: done=14, stopped=7, open=2
 - R-20261218-05 [open] Scientist polish and full-build wiring
 
 ## Health and integrity (warn only)
-- health :  / 
