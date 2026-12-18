@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T15:01:34 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T15:02:08 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
@@ -25,18 +25,18 @@ Local state generated: 2026-12-18T15:01:34 (schema 3). Snapshot, may be stale; t
 ## Departments
 | Department | Lead | Agents | Active | Errors |
 |---|---|---|---|---|
-| Executive Office | jarvis |  | 0 | 0 |
-| Research | jr-research-coordinator | fh-eggs fh-events fh-plants jr-channel-benchmarks jr-creature-anatomy jr-creature-motion-ai jr-rarity-collection jr-research-coordinator | 0 | 0 |
-| YouTube Intelligence & Strategy | fh-researcher | fh-monetization fh-researcher jr-game-systems-progression jr-liveops-event-intel jr-roblox-market-intel jr-roblox-platform-intel | 0 | 0 |
-| Editorial | cv-design | cv-design ed-captions ed-story jr-ui-ux-research | 0 | 0 |
-| Visual Production | jr-creature-art-direction | cv-3d cv-anim cv-vfx fh-blender fh-ui fh-vfx jr-creature-art-direction jr-vehicle-art-direction jr-vfx-visual-presentation | 2 | 0 |
-| Post-Production & Audio | fh-fsx | fh-fsx fh-sound jr-audio-identity | 0 | 0 |
-| Quality Assurance | cv-qa | cv-qa jr-performance-qa-reliability qa-captions-script qa-sync-delivery | 0 | 0 |
-| Analytics & Performance | jr-economy-monetization-research | an-data-validation an-growth an-performance an-retention jr-economy-monetization-research | 0 | 0 |
-| Technical Infrastructure | cv-dev | cv-data cv-dev cv-docs cv-studio fh-developer jr-blender-pipeline jr-roblox-engineering studio-keeper | 2 | 0 |
+| Executive Office | jarvis | 0 | 0 | 0 |
+| Research | jr-research-coordinator | 8 | 0 | 0 |
+| YouTube Intelligence & Strategy | fh-researcher | 6 | 0 | 0 |
+| Editorial | cv-design | 4 | 0 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 2 | 0 |
+| Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
+| Quality Assurance | cv-qa | 5 | 0 | 0 |
+| Analytics & Performance | jr-economy-monetization-research | 5 | 0 | 0 |
+| Technical Infrastructure | cv-dev | 8 | 2 | 0 |
 
 ## Failures not yet verified/completed
--   [] 
+none open (8 recent logged failures are resolved/verified)
 
 ## Research tasks
 Counts by status: done=14, stopped=7, open=2
