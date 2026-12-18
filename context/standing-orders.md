@@ -98,3 +98,4 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - 2026-12-18 (owner decision): lead mascot = the white-haired scientist (Sample A, [[Mascot Identity System]]). The brown-haired boy from the 2026-12-18 style sheet is shelved (too close to Banana Explains); 03 Character Design Bible is marked SHELVED. New rigged scientist asset: Videos\YouTube Media\_pipeline\scientist_proto.blend (char_lib.py).
 
 - 2026-12-18 owner rule: every new problem is handled immediately, as soon as it is found (dispatch a fix right away, don't queue it), and keep going until no open problems remain. Owner-only items (credentials, purchases, deletions) are raised to the owner at once instead.
+- 2026-12-18 owner: Jarvis may use Remotion (programmatic React video) in the VIBEANIMATIONS pipeline alongside Blender, mainly for captions, stat cards and motion graphics. Setup and licence notes: YouTube Media/09 Technical/Remotion.md.

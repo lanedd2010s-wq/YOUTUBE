@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T15:06:22 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T15:19:20 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
@@ -20,7 +20,7 @@ Local state generated: 2026-12-18T15:06:22 (schema 3). Snapshot, may be stale; t
 - previews_pending: 0
 - health_errors: 0
 - health_warn: 1
-- integrity_errors: 16
+- integrity_errors: 0
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
@@ -29,11 +29,11 @@ Local state generated: 2026-12-18T15:06:22 (schema 3). Snapshot, may be stale; t
 | Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
-| Visual Production | jr-creature-art-direction | 9 | 2 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 3 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
-| Quality Assurance | cv-qa | 5 | 0 | 0 |
+| Quality Assurance | cv-qa | 6 | 0 | 0 |
 | Analytics & Performance | jr-economy-monetization-research | 5 | 0 | 0 |
-| Technical Infrastructure | cv-dev | 8 | 2 | 0 |
+| Technical Infrastructure | cv-dev | 8 | 1 | 0 |
 
 ## Failures not yet verified/completed
 none open (13 recent logged failures are resolved/verified)
@@ -51,3 +51,12 @@ Counts by status: done=14, stopped=7, open=2
 - R-20261218-05 [open] Scientist polish and full-build wiring
 
 ## Health and integrity (warn only)
+- integrity warn: VP-0007: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0008: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0009: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0010: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0011: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0012: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0013: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0014: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0015: records gap: preview marked sent/approved but preview_file is missing
