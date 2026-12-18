@@ -113,3 +113,87 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - Description: not recorded
 - Severity: not recorded
 - Repair assignment: not recorded
+
+### F-009 Technical Infrastructure / Task T-20261218-002 dead-lettered: TEST failing task (backbone v3)
+- Incident ID: F-009
+- Timestamp: 2026-12-18 15:03
+- Date: 2026-12-18 15:03
+- Department: Technical Infrastructure
+- Agent/Service: cv-dev
+- Description: Task T-20261218-002 (script) failed 3 of 3 attempts and was moved to the dead-letter queue. Last result: exit : test-fail: deliberate failure
+- Severity: Medium
+- Root cause: not yet determined (last result: exit : test-fail: deliberate failure)
+- Repair assignment: cv-dev
+- Repair procedure: Read the output in queue\T-20261218-002.json, fix the script/cause, then run: jios.ps1 task retry -Id T-20261218-002
+- Verification result: not recorded
+- Prevention: not recorded
+- Status: Archived
+- Signature: task-dead:test-fail.ps1
+- Note: test incident
+
+### F-010 Technical Infrastructure / Task T-20261218-001 dead-lettered: TEST ok task (backbone v3)
+- Incident ID: F-010
+- Timestamp: 2026-12-18 15:03
+- Date: 2026-12-18 15:03
+- Department: Technical Infrastructure
+- Agent/Service: cv-dev
+- Description: Task T-20261218-001 (script) failed 3 of 3 attempts and was moved to the dead-letter queue. Last result: exit : test-ok ran at 2026-12-18T15:03:20
+- Severity: Medium
+- Root cause: not yet determined (last result: exit : test-ok ran at 2026-12-18T15:03:20)
+- Repair assignment: cv-dev
+- Repair procedure: Read the output in queue\T-20261218-001.json, fix the script/cause, then run: jios.ps1 task retry -Id T-20261218-001
+- Verification result: not recorded
+- Prevention: not recorded
+- Status: Open
+- Signature: task-dead:test-ok.ps1
+- Note: queue task T-20261218-001
+
+### F-011 Technical Infrastructure / TEST recurring probe
+- Incident ID: F-011
+- Timestamp: 2026-12-18 15:03
+- Date: 2026-12-18 15:03
+- Department: Technical Infrastructure
+- Agent/Service: test-agent
+- Description: test incident
+- Severity: Low
+- Root cause: test
+- Repair assignment: not recorded
+- Repair procedure: not recorded
+- Verification result: not recorded
+- Prevention: not recorded
+- Status: Open
+- Signature: test-sig
+
+### F-012 Technical Infrastructure / TEST recurring probe
+- Incident ID: F-012
+- Timestamp: 2026-12-18 15:03
+- Date: 2026-12-18 15:03
+- Department: Technical Infrastructure
+- Agent/Service: test-agent
+- Description: test incident
+- Severity: Low
+- Root cause: test
+- Repair assignment: not recorded
+- Repair procedure: not recorded
+- Verification result: not recorded
+- Prevention: not recorded
+- Status: Open
+- Signature: test-sig
+- Recurring: yes (also F-011, 2026-12-18 15:03)
+- Why the previous repair was insufficient: REQUIRED - not yet recorded
+
+### F-013 TestProj / legacy call probe
+- Incident ID: F-013
+- Timestamp: 2026-12-18 15:03
+- Date: 2026-12-18 15:03
+- Department: TestProj
+- Agent/Service: legacy call probe
+- Description: legacy call probe
+- Severity: Medium
+- Root cause: c
+- Repair assignment: not recorded
+- Repair procedure: f
+- Verification result: t
+- Prevention: p
+- Status: Completed
+- Signature: legacy-call-probe

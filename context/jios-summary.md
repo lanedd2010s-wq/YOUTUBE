@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T15:02:08 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T15:03:36 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
@@ -36,7 +36,8 @@ Local state generated: 2026-12-18T15:02:08 (schema 3). Snapshot, may be stale; t
 | Technical Infrastructure | cv-dev | 8 | 2 | 0 |
 
 ## Failures not yet verified/completed
-none open (8 recent logged failures are resolved/verified)
+- F-009 Technical Infrastructure / Task T-20261218-002 dead-lettered: TEST failing task (backbone v3) [Open] 2026-12-18 15:03
+- F-010 Technical Infrastructure / Task T-20261218-001 dead-lettered: TEST ok task (backbone v3) [Open] 2026-12-18 15:03
 
 ## Research tasks
 Counts by status: done=14, stopped=7, open=2
