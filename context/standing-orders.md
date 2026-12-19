@@ -30,8 +30,10 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 ### iPhone Home Screen tool — ACTIVE (2026-12-19)
 - Separate from YouTube and everything else (owner). Owner plugs in the iPhone and says in plain words what they want: folders, page order, dock, widgets. Keep it simple for them.
 - Rules agreed: back up first, show the new layout, change the phone only after the owner's yes, then read it back; undo restores the backup. Never deletes apps, photos or messages.
-- Status: built. Read, backup, a one-swap change and undo all worked on the real iPhone (iPhone 15, iOS 27.2.1) on 2026-12-19. Making new folders and big cleanups are not yet tried on it. Apple offers no official way to do this.
+- Status: built. Read, backup, a one-swap change and undo all worked on the real iPhone (iPhone 15, iOS 27.2.1) on 2026-12-19. A full cleanup with 13 new folders also worked the same day. A page is 6 rows of 4: a small widget takes 2 rows, so it cannot follow 5 full rows (iOS moves it up). Apple offers no official way to do this.
 - PC setup: `C:\Users\Owner\tools\iphone-layout` (Python venv; layout backups go in `backups`). The Apple Devices app must be open first. The code lives in the Claude session that built it.
+- Owner likes the page layout and the spider widget: keep both exactly as is (2026-12-19). Icon style: terminal look (dark tile, glowing pixel drawing, prompt line such as `>yt`). Layout put on the phone 2026-12-19 on the owner's yes and read back: 3 pages, 13 folders. Undo backup: `20261219-141516-944788`.
+- Remote start: widget "Start YouTube" (https://claude.ai/artifact/LURGmLd1MLziMA9s5EZ5Yh) opens Claude; the owner taps the session "Start YouTube production" and sends `start`, `status`, `stop` or `test`. Needs the PC on, the Claude app open and Remote Control on for that session. Connection test from the PC passed 2026-12-19; not yet tried from the phone, and no production run was started with it. Do not delete the session that built it: they share a folder.
 - PC/mouse/keyboard lighting: paused until the owner upgrades hardware.
 
 ## Retired Roblox projects (reference only, 2026-12-16)
