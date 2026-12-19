@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T06:59:41 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-19T07:56:25 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
