@@ -1,45 +1,45 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T17:10:03 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-19T17:58:09 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
-- agents: 54
-- active: 0
-- idle: 53
+- agents: 69
+- active: 2
+- idle: 66
 - errors: 0
 - assigned: 1
 - jobs_running: 0
 - projects: 27
-- productions_active: 4
+- productions_active: 3
 - published: 21
-- research_total: 96
+- research_total: 99
 - research_done: 84
-- research_running: 0
+- research_running: 3
 - editing: 0
 - qa_pending: 0
 - completed: 21
 - previews_pending: 0
 - health_errors: 0
-- health_warn: 0
+- health_warn: 1
 - integrity_errors: 2
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
 |---|---|---|---|---|
-| Executive Office | jarvis | 0 | 0 | 0 |
-| Research | jr-research-coordinator | 8 | 0 | 0 |
+| Executive Office | jarvis | 1 | 0 | 0 |
+| Research | jr-research-coordinator | 8 | 1 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
-| Visual Production | jr-creature-art-direction | 9 | 0 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 1 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
-| Quality Assurance | cv-qa | 6 | 0 | 0 |
-| Analytics & Performance | jr-economy-monetization-research | 5 | 0 | 0 |
-| Technical Infrastructure | cv-dev | 8 | 0 | 0 |
+| Quality Assurance | cv-qa | 8 | 0 | 0 |
+| Analytics & Performance | jr-economy-monetization-research | 6 | 0 | 0 |
+| Technical Infrastructure | cv-dev | 9 | 0 | 0 |
 
 ## Failures not yet verified/completed
 none open (13 recent logged failures are resolved/verified)
 
 ## Research tasks
-Counts by status: done=84, stopped=10, open=1, blocked=1
+Counts by status: done=84, stopped=10, open=1, blocked=1, running=3
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -52,6 +52,9 @@ Counts by status: done=84, stopped=10, open=1, blocked=1
 - R-20261218-07 [stopped] VP-0017 fact sheet: How deep is the ocean really (Challenger Deep)
 - R-20261218-08 [stopped] VP-0018 fact sheet: every building that was ever the tallest in the world
 - R-20261218-20 [blocked] Niche topic scan #2 (refill idea pool)
+- R-20261219-02 [running] Fact re-check of the final scripts for VP-0024, VP-0025 and VP-0026
+- R-20261219-03 [running] Production build task (not research): finish the VP-0024 scenes
+- R-20261219-04 [running] Production build task (not research): finish the VP-0025 and VP-0026 scenes
 
 ## Health and integrity (warn only)
 - integrity warn: VP-0021: records gap: preview marked sent/approved but preview_file is missing

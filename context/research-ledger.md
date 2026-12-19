@@ -833,3 +833,29 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - prior research checked: Daily Study 2026-12-18; Technique Library; none of the 4 video IDs were in the vault.
 - deliverable · priority: 02 Research/Daily Study/Daily Study 2026-12-19.md · high.
 - status: done 2026-12-19 · 5 new techniques T-0029..T-0033 + evidence log; audio and smoothness not measured
+
+### R-20261219-02: Fact re-check of the final scripts for VP-0024, VP-0025 and VP-0026
+- question / decision it feeds: does every narrated and on-screen claim match its source? Publish gate for all three videos.
+- lead: fh-eggs · supporting: none
+- scope owned: the claims in the final scripts and publish packages only · excluded: new topics, rewriting style
+- prior research checked: R-20261218-29 Fact Sheets (sections 1, 2, 4), R-20261218-24 niche scan round 2; they collected the facts, the final wording has not been re-checked
+- sources already claimed: those listed in the fact sheets and in each VP note
+- deliverable · priority: Findings/R-20261219-02 fh-eggs.md with PASS / FIX per claim · high
+- dependencies / handoff targets: Jarvis (publish gate)
+- status: done 2026-12-19 · [[R-20261219-02 fh-eggs]] · VP-0024 FIX (2 voice lines), VP-0025 FIX (1 soft voice line), VP-0026 FIX (1 voice line + text); Guinness currency and USGS toll-range pages (403) unverified
+
+### R-20261219-03: Production build task (not research): finish the VP-0024 scenes
+- question / decision it feeds: is VP-0024 ready for the render queue?
+- lead: fh-blender · supporting: none
+- scope owned: VP-0024 templates and props, stills, pace check · excluded: research, full render, publishing
+- prior research checked: R-20261218-29 Fact Sheets section 1 (source of the script); no new research needed
+- deliverable · priority: scene files ready to queue, defect list · high
+- status: in progress 2026-12-19
+
+### R-20261219-04: Production build task (not research): finish the VP-0025 and VP-0026 scenes
+- question / decision it feeds: are VP-0025 and VP-0026 ready for the render queue?
+- lead: fh-blender · supporting: none
+- scope owned: VP-0025 and VP-0026 templates and props, stills, pace check · excluded: research, full render, publishing
+- prior research checked: R-20261218-29 Fact Sheets sections 2 and 4 (source of the scripts); no new research needed
+- deliverable · priority: scene files ready to queue, defect list · high
+- status: in progress 2026-12-19

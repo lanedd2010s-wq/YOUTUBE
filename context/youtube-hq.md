@@ -45,3 +45,8 @@ aliases: [YouTube Media HQ]
 ## Hard rules
 > [!alert] Owner only
 > Every video gets an owner preview ([[Owner Preview Protocol]]). Nothing is uploaded, published or scheduled without the owner's explicit OK. No purchases or subscriptions, no credentials entered by agents. No fabricated sources, stats, quotes, records or analytics.
+
+## Control room (2026-12-19)
+- Team board, every agent live: http://localhost:8765/spider/team.html
+- [[HQ Structure 2026-12-19]] · [[Winning Topics]] · [[Upload Routes]] · [[Usage Report]] · [[Revenue Path]]
+- Final check for every video: `ready_gate.py <ID>`. Accounts: YouTube and Instagram; TikTok paused.

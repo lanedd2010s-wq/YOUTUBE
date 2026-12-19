@@ -113,3 +113,8 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - Description: not recorded
 - Severity: not recorded
 - Repair assignment: not recorded
+
+## 2026-12-19: production foreman stopped for about a day
+- **Cause:** every `vibe-production-foreman` run since 2026-12-19 02:14 UTC started in ask-first permission mode. Its first PowerShell command waited about 49 minutes for an approval nobody gave, then the run was cut off. Seven runs affected. The two daily tasks run in auto mode and work.
+- **Fix (owner only):** set the task's permission mode to Auto in the app and stop the waiting run. Agents must not change permission modes or approve prompts.
+- **Prevent:** when a scheduled task shows "stopped" or "needs input" twice, check its permission mode first.

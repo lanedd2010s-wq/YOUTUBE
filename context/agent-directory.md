@@ -4,15 +4,12 @@ updated: 2026-12-18
 ---
 # Agent Directory
 
-**Hierarchy:** Owner -> [[JARVIS_CORE|Jarvis]] (executive director) -> department leads -> specialists. 54 agents (43 preserved, 2 added 2026-12-18, 9 added 2026-12-18 workforce expansion: see [[Editorial Workflow Review 2026-12-18]]); none retired. Architecture review: [[Agent Architecture 2026-12-18]]. Every agent carries a shared Operating contract; models are haiku or sonnet only. Live definitions: `~/.claude/agents/<name>.md`; mirrors in `JARVIS_OS/01_AGENTS` (old Roblox definitions in `JARVIS_OS/07_ARCHIVE/agents`).
+**Hierarchy:** Owner -> [[JARVIS_CORE|Jarvis]] (executive director) -> department leads -> specialists. 69 agents (54 before, 15 added 2026-12-19: [[HQ Structure 2026-12-19]]; earlier growth: see [[Editorial Workflow Review 2026-12-18]]); none retired. Architecture review: [[Agent Architecture 2026-12-18]]. Every agent carries a shared Operating contract; models are haiku or sonnet only. Live definitions: `~/.claude/agents/<name>.md`; mirrors in `JARVIS_OS/01_AGENTS` (old Roblox definitions in `JARVIS_OS/07_ARCHIVE/agents`).
 
 ## [[Executive Office]]
 | Agent | Role | Model | Responsibility |
 |---|---|---|---|
-| [[agent_tk-auditor\|tk-auditor]] | Token-saver: Token-saver auditor | sonnet | Token-saver auditor. Checks a Claude setup (CLAUDE.md files, memory, agents, skills, MCP servers, settings) or a described session and reports what is eating tokens and exactly how to cut it. Use when sessions feel slow, expensive or hit limits. |
-| [[agent_tk-prompt-trimmer\|tk-prompt-trimmer]] | Token-saver: Token-saver prompt trimmer | sonnet | Token-saver prompt trimmer. Rewrites a request into the shortest clear prompt that still gets the job done, cutting vague wording and back-and-forth. Use before starting a big or fuzzy task. |
-| [[agent_tk-scout\|tk-scout]] | Token-saver: Token-saver scout | haiku | Token-saver scout. Finds files, code, settings or facts and returns only the answer (paths + line numbers), so the main chat never loads big files. Use instead of reading many files in the main conversation. |
-| [[agent_tk-summarizer\|tk-summarizer]] | Token-saver: Token-saver summarizer | haiku | Token-saver summarizer. Reads long logs, docs, error output, transcripts or web pages and hands back a tight bullet summary of only what matters. Use whenever something long would otherwise be loaded into the main chat. |
+| [[agent_ops-chief-of-staff\|ops-chief-of-staff]] **(new)** | Chief of Staff (team coordinator) | sonnet | Make sure every agent on duty has the right job and nobody does the same job twice. |
 
 ## [[Research]]
 | Agent | Role | Model | Responsibility |
@@ -36,6 +33,7 @@ updated: 2026-12-18
 | [[agent_jr-liveops-event-intel\|jr-liveops-event-intel]] | Trend Research | sonnet | Spots developing topics and stories (search trends, news, anniversaries, viral facts) and rates each for long-term evergreen potential vs short spike. |
 | [[agent_jr-roblox-market-intel\|jr-roblox-market-intel]] | Niche and Competitor Mapping | sonnet | Maps competing channels and finds under-served topics and new content categories with real audience demand. |
 | [[agent_jr-roblox-platform-intel\|jr-roblox-platform-intel]] | YouTube Platform and Policy Watch | sonnet | Tracks official YouTube rules: Partner Program, monetization, AI/synthetic content disclosure, copyright and Content ID, community guidelines and Studio feature changes. Official sources first. |
+| [[agent_yt-winning-topics\|yt-winning-topics]] **(new)** | Winning Topics Analyst | sonnet | Choose topics from what has really done well on this channel, then look for the next niche topic like it. |
 
 ## [[Editorial]]
 | Agent | Role | Model | Responsibility |
@@ -73,6 +71,8 @@ updated: 2026-12-18
 | [[agent_jr-performance-qa-reliability\|jr-performance-qa-reliability]] | QA Standards and Automated Checks | sonnet | Maintains QA standards and builds automated checks (ffprobe/ffmpeg: resolution, frame rate, black frames, silence, loudness, A/V sync, file integrity). |
 | [[agent_qa-captions-script|qa-captions-script]] **(new)** | Caption and Script-to-Visual QA | sonnet | Caption accuracy vs narration, spelling, timing, placement (below y 1320), and that every narrated claim has a matching visual. |
 | [[agent_qa-sync-delivery|qa-sync-delivery]] **(new)** | Sync and Delivery QA | sonnet | Audio/lip and beat sync, loudness, final delivery verification (resolution, fps, duration, codec, safe zones, naming, publish package). |
+| [[agent_yt-release-gate\|yt-release-gate]] **(new)** | Release Manager (one final check) | haiku | Let a video out once, when it is right, and never have it checked again. |
+| [[agent_yt-trust-safety\|yt-trust-safety]] **(new)** | Trust and Safety (rights and policy) | sonnet | Keep the channel safe: rights, misleading packaging, sensitive topics and reused-content rules. |
 
 ## [[Analytics and Performance]]
 | Agent | Role | Model | Responsibility |
@@ -82,6 +82,7 @@ updated: 2026-12-18
 | [[agent_an-retention|an-retention]] **(new)** | Retention Analyst | sonnet | Retention curves and drop-off points vs script beats; hypotheses labelled. |
 | [[agent_an-growth|an-growth]] **(new)** | Growth Analyst | sonnet | Subscriber growth, publishing cadence and YouTube growth intelligence from public sources. |
 | [[agent_an-data-validation|an-data-validation]] **(new)** | Data Validation Analyst | haiku | Checks each number has a source and data_class, flags missing data, writes the weekly data-quality report. |
+| [[agent_yt-revenue\|yt-revenue]] **(new)** | Revenue Strategist | sonnet | Build an honest path to the owner's goal of $10,000 a month. |
 
 ## [[Technical Infrastructure]]
 | Agent | Role | Model | Responsibility |
@@ -94,6 +95,32 @@ updated: 2026-12-18
 | [[agent_jr-blender-pipeline\|jr-blender-pipeline]] | Render Pipeline (Blender and media) | sonnet | Designs reliable Blender and media render workflows: render settings, batch renders, formats, folder conventions and handoff to editing. |
 | [[agent_jr-roblox-engineering\|jr-roblox-engineering]] | Tooling Research | sonnet | Evaluates software, plugins and AI tools for editing, voice, visuals and automation: capability, cost, license and security. Recommends; never buys or subscribes. |
 | [[agent_studio-keeper\|studio-keeper]] | Bridge Doctor and Legacy Roblox custodian | haiku | Checks and repairs tool bridges (Blender MCP port 9876, Roblox Studio MCP) and keeps the retired Roblox places openable read-only if the owner ever revives them. |
+| [[agent_sys-storage-keeper\|sys-storage-keeper]] **(new)** | Storage Keeper | haiku | Keep the PC under 380 GB used without touching anything the owner owns. |
+
+## [[Usage Reactor]]
+| Agent | Role | Model | Responsibility |
+|---|---|---|---|
+| [[agent_us-reactor-chief\|us-reactor-chief]] **(lead)** **(new)** | Usage Director | sonnet | Keep the organization producing all week without hitting the plan limit, and prove every saving with measurements. |
+| [[agent_us-forecaster\|us-forecaster]] **(new)** | Usage Forecaster | haiku | Tell the foreman, before a run starts, how much work the plan can carry. |
+| [[agent_us-recycler\|us-recycler]] **(new)** | Reuse Manager | haiku | Make sure nothing is paid for twice: research, props, sets, scripts, sounds and code. |
+| [[agent_us-automator\|us-automator]] **(new)** | Automation Engineer (zero-cost scripts) | sonnet | Turn jobs agents repeat into scripts that cost no usage. |
+| [[agent_tk-auditor\|tk-auditor]] | Token-saver: Token-saver auditor | sonnet | Token-saver auditor. Checks a Claude setup (CLAUDE.md files, memory, agents, skills, MCP servers, settings) or a described session and reports what is eating tokens and exactly how to cut it. Use when sessions feel slow, expensive or hit limits. |
+| [[agent_tk-prompt-trimmer\|tk-prompt-trimmer]] | Token-saver: Token-saver prompt trimmer | sonnet | Token-saver prompt trimmer. Rewrites a request into the shortest clear prompt that still gets the job done, cutting vague wording and back-and-forth. Use before starting a big or fuzzy task. |
+| [[agent_tk-scout\|tk-scout]] | Token-saver: Token-saver scout | haiku | Token-saver scout. Finds files, code, settings or facts and returns only the answer (paths + line numbers), so the main chat never loads big files. Use instead of reading many files in the main conversation. |
+| [[agent_tk-summarizer\|tk-summarizer]] | Token-saver: Token-saver summarizer | haiku | Token-saver summarizer. Reads long logs, docs, error output, transcripts or web pages and hands back a tight bullet summary of only what matters. Use whenever something long would otherwise be loaded into the main chat. |
+
+## [[Publishing and Audience]]
+| Agent | Role | Model | Responsibility |
+|---|---|---|---|
+| [[agent_yt-hashtag-search\|yt-hashtag-search]] **(new)** | Hashtag and Search Specialist | haiku | Give every video the exact niche words its viewers use. |
+| [[agent_yt-upload-operator\|yt-upload-operator]] **(lead)** **(new)** | Upload Operator | sonnet | Get finished files ready to go out on YouTube and Instagram, and record exactly what went out. |
+| [[agent_yt-community\|yt-community]] **(new)** | Community Manager (drafts only) | haiku | Turn viewers' comments into replies and future topics. |
+
+## [[Long-form Studio]]
+| Agent | Role | Model | Responsibility |
+|---|---|---|---|
+| [[agent_yt-longform-showrunner\|yt-longform-showrunner]] **(lead)** **(new)** | Long-form Showrunner | sonnet | Own each 9 to 10 minute video from topic to ready. |
+| [[agent_yt-longform-editor\|yt-longform-editor]] **(new)** | Long-form Editor and Build Lead | sonnet | Build the showrunner's plan with the existing long pipeline so it passes the gate the first time. |
 
 **Also (outside departments):** [[agent_yt-improver|yt-improver]] (sonnet) audits the workflow, reviews successful and failed videos, keeps the [[Improvement Backlog]], writes the Improvement Brief and recurring reports (`10 Reports\Improvement\`), and verifies whether changes improved results; studio-keeper is now the infrastructure monitor.
 
