@@ -1,18 +1,18 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T01:59:41 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-19T02:59:41 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
-- active: 1
-- idle: 52
+- active: 0
+- idle: 53
 - errors: 0
 - assigned: 1
 - jobs_running: 0
 - projects: 27
 - productions_active: 4
 - published: 21
-- research_total: 74
-- research_done: 61
+- research_total: 85
+- research_done: 72
 - research_running: 1
 - editing: 0
 - qa_pending: 0
@@ -26,7 +26,7 @@ Local state generated: 2026-12-19T01:59:41 (schema 3). Snapshot, may be stale; t
 | Department | Lead | Agents | Active | Errors |
 |---|---|---|---|---|
 | Executive Office | jarvis | 0 | 0 | 0 |
-| Research | jr-research-coordinator | 8 | 1 | 0 |
+| Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
 | Visual Production | jr-creature-art-direction | 9 | 0 | 0 |
@@ -39,7 +39,7 @@ Local state generated: 2026-12-19T01:59:41 (schema 3). Snapshot, may be stale; t
 none open (13 recent logged failures are resolved/verified)
 
 ## Research tasks
-Counts by status: done=61, stopped=10, open=1, blocked=1, running=1
+Counts by status: done=72, stopped=10, open=1, blocked=1, running=1
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -52,7 +52,7 @@ Counts by status: done=61, stopped=10, open=1, blocked=1, running=1
 - R-20261218-07 [stopped] VP-0017 fact sheet: How deep is the ocean really (Challenger Deep)
 - R-20261218-08 [stopped] VP-0018 fact sheet: every building that was ever the tallest in the world
 - R-20261218-20 [blocked] Niche topic scan #2 (refill idea pool)
-- R-20261218-56 [running] The town that put up mirrors to get winter sun (Rjukan, Norway)
+- R-20261218-67 [running] The Lord Howe Island stick insect, found alive on Ball's Pyramid in 2001
 
 ## Health and integrity (warn only)
 - integrity warn: VP-0021: records gap: preview marked sent/approved but preview_file is missing

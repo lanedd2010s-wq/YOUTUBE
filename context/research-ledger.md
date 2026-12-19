@@ -672,8 +672,85 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - output: V\02 Research\Long Videos\LV-13 Glacier Mice Fact Sheet.md
 
 ### R-20261218-56: The town that put up mirrors to get winter sun (Rjukan, Norway)
-- status: active
+- status: done 2026-12-19
 - desk: fh-plants (Places)
 - question: Is there enough verified material for a 10-minute video on Rjukan's 2013 sun mirrors, the 1913 idea, the 1928 cable car and Viganella's 2006 mirror?
 - prior research checked: Next Long Topics 2026-12-19 (R-41); Video Ideas.md
 - output: V\02 Research\Long Videos\LV-14 Rjukan Sun Mirrors Fact Sheet.md
+
+### R-20261218-57: Brunel's atmospheric railway (trains pulled by air, 1847-1848)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy (Historical)
+- question: Is there enough verified material for a 10-minute video on the South Devon atmospheric railway, its leather flap, and why it failed?
+- prior research checked: vault search for "atmospheric railway" (none); Video Ideas.md
+- output: V\02 Research\Long Videos\LV-15 Atmospheric Railway Fact Sheet.md
+
+### R-20261218-58: The Stockholm telephone tower (thousands of wires over one city, 1887 onward)
+- status: done 2026-12-19
+- desk: fh-plants (Places)
+- question: Is there enough verified material for a 10-minute video on Telefontornet, why it was built, how it emptied and how it ended?
+- prior research checked: vault search for "Telefontornet" and "telephone tower"
+- output: V\02 Research\Long Videos\LV-16 Stockholm Telephone Tower Fact Sheet.md
+
+### R-20261218-59: The clocks of Paris that ran on compressed air (1880 to the 1920s)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy (Historical)
+- question: Is there enough verified material for a 10-minute video on Paris's pneumatic clock network (Popp, Resch), how it worked, the 1910 flood and its end?
+- prior research checked: vault search for "pneumatic clock" and "Popp"
+- output: V\02 Research\Long Videos\LV-17 Paris Air Clocks Fact Sheet.md
+
+### R-20261218-60: The 1858 Atlantic cable that worked for about three weeks
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai (Science and Inventions)
+- question: Is there enough verified material for a 10-minute video on the 1858 cable, its slow signals, and whether Whitehouse's high voltage killed it?
+- prior research checked: vault search for "Atlantic cable" and "Whitehouse"
+- output: V\02 Research\Long Videos\LV-18 1858 Atlantic Cable Fact Sheet.md
+
+### R-20261218-61: Britain's concrete sound mirrors (1915 to 1930s)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy (Historical Research)
+- question: Is there enough verified material for a 10-minute video on the concrete "listening ears" at Denge and along the coast, how they worked, and why radar replaced them?
+- prior research checked: vault search for "sound mirror", "acoustic mirror", "Denge"
+- output: V\02 Research\Long Videos\LV-19 Sound Mirrors Fact Sheet.md
+
+### R-20261218-62: The ice trade, New England ice shipped to India (1806 to 1880s)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy (Historical Research)
+- question: Is there enough verified material for a 10-minute video on Frederic Tudor, the 1833 voyage of ice to Calcutta, and how the ice survived?
+- prior research checked: vault search for "ice trade", "Frederic Tudor"
+- output: V\02 Research\Long Videos\LV-20 Ice to India Fact Sheet.md
+
+### R-20261218-63: Turning off the American Falls at Niagara (1969)
+- status: done 2026-12-19
+- desk: fh-plants (Geography and Incredible Places)
+- question: Is there enough verified material for a 10-minute video on the 1969 dewatering, what was found, and why the rocks were left in place?
+- prior research checked: vault search for "American Falls", "dewater"
+- output: V\02 Research\Long Videos\LV-21 Niagara Turned Off Fact Sheet.md
+
+### R-20261218-64: The Great Epizootic, the 1872 horse flu that stopped American cities
+- status: done 2026-12-19
+- desk: jr-creature-anatomy
+- question: What verifiably happened when horse influenza crossed North America in 1872 to 1873, and is it enough for a 10-minute video?
+- prior research checked: vault search for "epizootic" on 2026-12-19: no earlier notes
+- output: YouTube Media/02 Research/Long Videos/LV-22 Horse Flu 1872 Fact Sheet.md
+
+### R-20261218-65: The Belville family, who sold Greenwich time in London (1836 to about 1940)
+- status: done 2026-12-19
+- desk: fh-events
+- question: What is verifiably known about the Belvilles' time service, and is it enough for a 10-minute video?
+- prior research checked: vault search for "Belville" on 2026-12-19: no earlier notes
+- output: YouTube Media/02 Research/Long Videos/LV-23 The Time Sellers Fact Sheet.md
+
+### R-20261218-66: The 1834-1836 Bordeaux telegraph fraud on France's Chappe semaphore line
+- status: done 2026-12-19
+- desk: fh-events
+- question: What is verifiably known about the Blanc brothers' use of the optical telegraph, and is it enough for a 10-minute video?
+- prior research checked: vault search for "Chappe", "semaphore", "Blanc brothers" on 2026-12-19: no earlier notes
+- output: YouTube Media/02 Research/Long Videos/LV-24 The Telegraph Fraud of 1834 Fact Sheet.md
+
+### R-20261218-67: The Lord Howe Island stick insect, found alive on Ball's Pyramid in 2001
+- status: active
+- desk: jr-creature-motion-ai
+- question: What is verifiably known about the loss, rediscovery and return of the insect, and is it enough for a 10-minute video?
+- prior research checked: vault search for "Ball's Pyramid", "stick insect", "Dryococelus" on 2026-12-19: no earlier notes
+- output: YouTube Media/02 Research/Long Videos/LV-25 The Insect on the Rock Fact Sheet.md
