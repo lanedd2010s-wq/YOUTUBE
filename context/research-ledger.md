@@ -796,3 +796,31 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - question: What is firmly documented about Jean Bertin's Aerotrain (1965 to 1977), and can it carry a 10-minute video?
 - prior research checked: no vault mention of Aerotrain
 - output: YouTube Media/02 Research/Long Videos/LV-31 The Train That Floated on Air Fact Sheet.md
+
+### R-20261218-74: The Mundaneum, a paper search engine
+- status: done 2026-12-19
+- desk: jr-creature-anatomy (Historical Research)
+- question: Can the story of Otlet and La Fontaine's Mundaneum (card index, paid queries by post, 1934 removal) carry a 10-minute video on solid sources?
+- prior research checked: vault search 2026-12-19 05:13, no mention
+- output: YouTube Media/02 Research/Long Videos/LV-32 The Search Engine Made of Paper Fact Sheet.md
+
+### R-20261218-75: Cragside, the house run by water
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai (Science, Discoveries and Inventions)
+- question: Can the story of William Armstrong's Cragside (hydraulic machines, early hydroelectric light) carry a 10-minute video on solid sources?
+- prior research checked: vault search 2026-12-19 05:13, no mention
+- output: YouTube Media/02 Research/Long Videos/LV-33 The House That Ran on Water Fact Sheet.md
+
+### R-20261218-76: The Steel Ball That Hung in the Deep (Beebe and Barton's Bathysphere, 1930 to 1934)
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai
+- question: Is there a fully sourced 10-minute story in the Bathysphere dives off Bermuda, and what must not be said?
+- prior research checked: vault search for Bathysphere 2026-12-19, 0 mentions
+- output: YouTube Media/02 Research/Long Videos/LV-34 The Steel Ball in the Deep Fact Sheet.md
+
+### R-20261218-77: The Subway Pushed by a Giant Fan (Alfred Ely Beach, New York, 1870)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy
+- question: Is there a fully sourced 10-minute story in Beach's pneumatic railway under Broadway, and which popular claims are myths?
+- prior research checked: vault search for Beach Pneumatic, Ely Beach, pneumatic subway 2026-12-19, 0 mentions
+- output: YouTube Media/02 Research/Long Videos/LV-35 The Subway Pushed by a Fan Fact Sheet.md
