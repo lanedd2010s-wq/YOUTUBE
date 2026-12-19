@@ -27,6 +27,13 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - **Mascot (owner pick 2026-12-17): Sample A Classic**: wild white burst hair, brass goggles on forehead, white moustache, bright blue glowing eyes, lab coat, blue shirt, red tie. Permanent: appears in every video. Model `Videos\YouTube Media\Mascot Samples\Mascot_Sample_A.blend`, builder `mascot.py` variant A; rules in [[Mascot Identity System]]. Name not chosen yet (owner's call). Every video: 30-45 s default (owner 2026-12-17; longer only if the story needs it), hard max 59 s ([[Shorts Format Spec]]), 22-step [[Production Pipeline]].
 - **Creative Intelligence directive (owner, 2026-12-17, permanent):** research, analyse, learn, implement, measure, improve, every video. Lessons with evidence levels (D/C/H) in [[Creative Intelligence Database]]; category rotation (A hypotheticals, B science, C funny-educational, D what-would-happen, E facts/mysteries, F experimental) in [[Creative Formats and Categories]]; no-regression scorecard in [[Quality Baseline]]; owner references go to `Videos\YouTube Media\Reference Library\_Inbox` and are analysed per [[Reference Library]]. Mascot's 4 signature traits (wild hair, goggles, lab outfit, glowing blue eyes) never disappear. Hypotheticals still need real-science receipts.
 
+### iPhone Home Screen tool — ACTIVE (2026-12-19)
+- Separate from YouTube and everything else (owner). Owner plugs in the iPhone and says in plain words what they want: folders, page order, dock, widgets. Keep it simple for them.
+- Rules agreed: back up first, show the new layout, change the phone only after the owner's yes, then read it back; undo restores the backup. Never deletes apps, photos or messages.
+- Status: built. Read, backup, a one-swap change and undo all worked on the real iPhone (iPhone 15, iOS 27.2.1) on 2026-12-19. Making new folders and big cleanups are not yet tried on it. Apple offers no official way to do this.
+- PC setup: `C:\Users\Owner\tools\iphone-layout` (Python venv; layout backups go in `backups`). The Apple Devices app must be open first. The code lives in the Claude session that built it.
+- PC/mouse/keyboard lighting: paused until the owner upgrades hardware.
+
 ## Retired Roblox projects (reference only, 2026-12-16)
 ### Break Cars for Strength ([[Break Cars for Strength/Home]]) — RETIRED
 - Roblox strength game: punch everyday cars. Current spec (Lane 2026-12-16, supersedes older lines): 10 islands planned but only island 1 is built, as one long island with 8-9 car levels; stacked cars that explode; 8 players share the lane with per-player progress; rebirths IN (they unlock better bags in a bag area); upgrades and eggs areas; Blender models; top-studio polish. Phone first.
