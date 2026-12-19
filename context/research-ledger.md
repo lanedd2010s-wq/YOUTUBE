@@ -824,3 +824,12 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - question: Is there a fully sourced 10-minute story in Beach's pneumatic railway under Broadway, and which popular claims are myths?
 - prior research checked: vault search for Beach Pneumatic, Ely Beach, pneumatic subway 2026-12-19, 0 mentions
 - output: YouTube Media/02 Research/Long Videos/LV-35 The Subway Pushed by a Fan Fact Sheet.md
+
+
+### R-20261219-01: Daily expert Shorts study (frame by frame), day 2
+- question / decision it feeds: owner directive 2026-12-18 - daily YouTube expert study, permanent.
+- lead: Jarvis · supporting: none
+- scope owned: 4 Shorts (RealLifeLore, MinuteEarth, Zack D. Films, TED-Ed), 15-point frame review, daily note, Technique Library additions.
+- prior research checked: Daily Study 2026-12-18; Technique Library; none of the 4 video IDs were in the vault.
+- deliverable · priority: 02 Research/Daily Study/Daily Study 2026-12-19.md · high.
+- status: done 2026-12-19 · 5 new techniques T-0029..T-0033 + evidence log; audio and smoothness not measured
