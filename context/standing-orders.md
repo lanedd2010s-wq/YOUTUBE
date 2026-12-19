@@ -120,3 +120,5 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - 2026-12-18 map rule: any map shown in a video must use real coastline data (Natural Earth, public domain; example `_pipeline/vp0021_nz.json`), never hand-made blobs.
 
 - 2026-12-19: TikTok views fell to 0-4 from Dec 18 8 AM on; TikTok pace is one post a day until a post passes 50 views (details: YouTube Media/05 Production Pipeline/Posting Steps TikTok and Instagram.md). Roblox Studio tools switched off in Claude settings to save usage; undo: .claude/backups/roblox_mcp_20261219/restore.py.
+
+> **HOLD (owner, Sat 2026-12-19, 11:55 ET):** nothing is posted on Instagram or TikTok until the OWNER says to start again. Keep all their data, notes, clips and captions. The owner has entered the Instagram code and is finishing its verification. YouTube continues. This replaces the earlier rule that a cleared code is enough.
