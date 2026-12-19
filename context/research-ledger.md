@@ -749,8 +749,50 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - output: YouTube Media/02 Research/Long Videos/LV-24 The Telegraph Fraud of 1834 Fact Sheet.md
 
 ### R-20261218-67: The Lord Howe Island stick insect, found alive on Ball's Pyramid in 2001
-- status: active
+- status: done 2026-12-19
 - desk: jr-creature-motion-ai
 - question: What is verifiably known about the loss, rediscovery and return of the insect, and is it enough for a 10-minute video?
 - prior research checked: vault search for "Ball's Pyramid", "stick insect", "Dryococelus" on 2026-12-19: no earlier notes
 - output: YouTube Media/02 Research/Long Videos/LV-25 The Insect on the Rock Fact Sheet.md
+
+### R-20261218-68: Louis Brennan's gyroscope monorail, 1907 to 1910
+- status: done 2026-12-19
+- desk: science
+- question: What did Brennan's self-balancing one-rail train do, who rode it, how did it balance, and why was it dropped?
+- prior research checked: vault searched 2026-12-19, see night log
+- output: YouTube Media/02 Research/Long Videos/LV-26 The Train That Balanced on One Rail Fact Sheet.md
+
+### R-20261218-69: Watkin's Tower, London's unfinished rival to the Eiffel Tower, 1889 to 1907
+- status: done 2026-12-19
+- desk: history
+- question: How was the Wembley tower planned, how far did it get, why did it stop, and what happened to it?
+- prior research checked: vault searched 2026-12-19, see night log
+- output: YouTube Media/02 Research/Long Videos/LV-27 Londons Unfinished Eiffel Tower Fact Sheet.md
+
+### R-20261218-70: The Phillips Machine (MONIAC), the computer that ran on water, 1949
+- status: done 2026-12-19
+- desk: science
+- question: Can the Phillips Machine carry a 9 to 11 minute video, with every key fact sourced?
+- prior research checked: vault search for MONIAC and Phillips machine, 2026-12-19: none
+- output: YouTube Media/02 Research/Long Videos/LV-28 The Computer That Ran on Water Fact Sheet.md
+
+### R-20261218-71: The moving pavement of the 1900 Paris Exposition
+- status: done 2026-12-19
+- desk: history
+- question: Can the 1900 moving pavement carry a 9 to 11 minute video, with every key fact sourced?
+- prior research checked: vault search for moving sidewalk, moving pavement, trottoir, Rue de l'Avenir, 2026-12-19: none
+- output: YouTube Media/02 Research/Long Videos/LV-29 The Moving Street of Paris 1900 Fact Sheet.md
+
+### R-20261218-72: The Telharmonium, music streamed by telephone, New York 1906
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai
+- question: Is there a checkable 10-minute story in Thaddeus Cahill's Telharmonium (giant electric organ, music sold over telephone wires, 1897 to about 1914)?
+- prior research checked: vault searched 2026-12-19, no earlier mention
+- output: YouTube Media/02 Research/Long Videos/LV-30 The Music Machine That Filled a Building Fact Sheet.md
+
+### R-20261218-73: The Aerotrain, France's hover train
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai
+- question: What is firmly documented about Jean Bertin's Aerotrain (1965 to 1977), and can it carry a 10-minute video?
+- prior research checked: no vault mention of Aerotrain
+- output: YouTube Media/02 Research/Long Videos/LV-31 The Train That Floated on Air Fact Sheet.md
