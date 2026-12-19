@@ -565,3 +565,24 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - question: verified story beats, numbers, conflicts and reference pictures for a 9 to 11 minute video
 - prior research checked: R-20261218-32 shortlist item 1 (hotel numbers conflict)
 - output: YouTube Media/02 Research/Long Videos/LV-03 Moved Buildings Fact Sheet.md
+
+### R-20261218-41: Next ten niche long-video topics, scored
+- status: active
+- desk: Historical Research
+- question: which ten niche true stories would carry a 9 to 11 minute animated video, and what do existing YouTube videos on each look like?
+- prior research checked: R-32 shortlist (Video Ideas.md), LV-01 to LV-03 fact sheets
+- output: V\02 Research\Long Videos\Next Long Topics 2026-12-19.md
+
+### R-20261218-42: Fact sheets for four shortlisted Shorts
+- status: active
+- desk: Science, Discoveries and Inventions
+- question: verified facts, risks and picture references for Pele's hair, glacier mice (moss balls), the man in Daguerre's empty Paris street (1838), and dunes that push each other
+- prior research checked: R-32 shortlist (Video Ideas.md)
+- output: V\02 Research\Shorts Fact Sheets\ (one note per topic)
+
+### R-20261218-43: First long videos on a small Shorts channel
+- status: done 2026-12-19
+- desk: YouTube Platform and Policy Watch
+- question: what official YouTube settings and proven habits help a small Shorts channel's first 10-minute videos (related video link, end screens, chapters, verification-gated features, upload limits, first 30 seconds)?
+- prior research checked: R-30 hashtags, R-31 10K views
+- output: V\02 Research\Findings\R-43 First Long Videos.md
