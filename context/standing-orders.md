@@ -38,6 +38,7 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - Team fh-*; charter [[Fish Game/Agent Team]]; intel in `Fish Game/Intel/` (the four research disciplines live there).
 - 2026-12-16: not the active build target. The 11 fh-* agents are reassigned to CreatureVerse research support (registry Part I §2); their legacy research is indexed as FH-LEGACY in the Source Index.
 ### CreatureVerse ([[CreatureVerse/00 Master Plan]], [[CreatureVerse/Dashboard]])
+- **Creature notes and library files deleted 2026-12-19 on the owner's word**; one copy of the list remains in `Documents\CreatureVerse\data\source`.
 - 320 creatures (CR-01-01..CR-20-16, 20 families x 16) from read-only `creatures_320.json`; additions go in overlays.
 - **No Supabase**: Roblox DataStores only. Team cv-*. Files in `Documents\CreatureVerse` (blender/, roblox/place/CreatureVerse_Dev.rbxlx).
 ### Truck Game ([[Truck Game/Home]])
@@ -122,3 +123,5 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - 2026-12-19: TikTok views fell to 0-4 from Dec 18 8 AM on; TikTok pace is one post a day until a post passes 50 views (details: YouTube Media/05 Production Pipeline/Posting Steps TikTok and Instagram.md). Roblox Studio tools switched off in Claude settings to save usage; undo: .claude/backups/roblox_mcp_20261219/restore.py.
 
 > **HOLD (owner, Sat 2026-12-19, 11:55 ET):** nothing is posted on Instagram or TikTok until the OWNER says to start again. Keep all their data, notes, clips and captions. The owner has entered the Instagram code and is finishing its verification. YouTube continues. This replaces the earlier rule that a cleared code is enough.
+
+- **Storage (owner, 2026-12-19):** "please make sure whatever doesn't need to go into my PC for storage, take it away." Keep the PC lean: once a video is live and its finished mp4 opens fine, its render frames, fix renders and test frames are leftovers. Always keep finished mp4s, _hq masters, scripts, .blend, audio, thumbnails, covers, captions and notes. Render photos (owner, 2026-12-19): keep only the ones from recently published videos, in `Videos\YouTube Media\Review Photos`; once they are reviewed and what is needed from them has been brought to the owner, delete them. The owner also said to delete what Jarvis clearly doesn't need, but keep research and photo references. Look inside first; ask before anything the owner hasn't named or that holds their own work. Never touch the owner's games, Documents, Pictures or Downloads without being told.
