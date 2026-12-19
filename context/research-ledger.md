@@ -461,4 +461,4 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - sources already claimed: R-25 sources.
 - deliverable · priority: VP-00xx_mix_v2.wav + timing_v2.json + fitted storyboard v2 · urgent.
 - dependencies / handoff targets: VP-0017 and VP-0018 builders.
-- status: in progress 2026-12-18
+- status: done 2026-12-18

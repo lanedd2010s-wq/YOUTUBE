@@ -1,18 +1,18 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T17:30:43 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T18:59:39 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
-- active: 1
-- idle: 51
+- active: 0
+- idle: 52
 - errors: 1
 - assigned: 1
 - jobs_running: 0
 - projects: 23
 - productions_active: 6
 - published: 15
-- research_total: 39
-- research_done: 27
+- research_total: 44
+- research_done: 32
 - research_running: 0
 - editing: 0
 - qa_pending: 0
@@ -26,10 +26,10 @@ Local state generated: 2026-12-18T17:30:43 (schema 3). Snapshot, may be stale; t
 | Department | Lead | Agents | Active | Errors |
 |---|---|---|---|---|
 | Executive Office | jarvis | 0 | 0 | 0 |
-| Research | jr-research-coordinator | 8 | 1 | 0 |
+| Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 1 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
-| Visual Production | jr-creature-art-direction | 9 | 3 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 2 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
 | Quality Assurance | cv-qa | 6 | 0 | 0 |
 | Analytics & Performance | jr-economy-monetization-research | 5 | 0 | 0 |
@@ -39,7 +39,7 @@ Local state generated: 2026-12-18T17:30:43 (schema 3). Snapshot, may be stale; t
 none open (13 recent logged failures are resolved/verified)
 
 ## Research tasks
-Counts by status: done=27, stopped=10, open=1, blocked=1
+Counts by status: done=32, stopped=10, open=1, blocked=1
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization

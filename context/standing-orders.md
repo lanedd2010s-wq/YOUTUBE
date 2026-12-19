@@ -106,3 +106,4 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - 2026-12-18 owner: STOP the new scientist rig work (R-05 cancelled). Build every video with the existing proven toolchain (as VP-0015 was built: _pipeline shortbuild.py / templates). Videos can be built over time, not all at once.
 
 - 2026-12-18 owner: post every finished video to EVERY account (YouTube, Instagram, TikTok) via the signed-in browser pane; rules in 00 Command/Autonomous Production Mode.md 'Cross-platform publishing'.
+- 2026-12-18 owner (evening): usage thresholds changed: keep producing until about 80%, then research, then at about 90% write everything into the vault notes and the database. The owner likes the lively look (colour-changing walls, wide/close shots); keep it.
