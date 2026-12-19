@@ -462,3 +462,25 @@ Sources: [[Source Index]] · Findings: `Findings/<research_id> <agent>.md`
 - deliverable · priority: VP-00xx_mix_v2.wav + timing_v2.json + fitted storyboard v2 · urgent.
 - dependencies / handoff targets: VP-0017 and VP-0018 builders.
 - status: done 2026-12-18
+
+### R-20261218-27: Pre-publish fact re-check VP-0019, VP-0021, VP-0023
+- status: done
+- desk: fh-eggs
+- question: is every spoken line, on-screen card and comp.json card in VP-0019, VP-0021 and VP-0023 supported by a page read today?
+- prior research checked: R-20261218-17 and R-20261218-19 fact sheets plus the VP-0019 source sheet linked in its note; R-20261218-25 is the same check done for VP-0017, VP-0018 and VP-0020, so those are not repeated.
+- output: a "Fact re-check (R-27)" section in each of the three VP notes
+
+### R-20261218-28: Covers for VP-0019, VP-0021, VP-0023
+- status: done
+- desk: fh-ui
+- question: finished 9:16 and 16:9 covers for the three videos, in the same method as VP-0020's
+- prior research checked: R-20261218-23 (cover method, done for VP-0017, VP-0018 and VP-0020); no covers exist yet for these three.
+- output: cover folders plus a "Cover" section in each VP note
+
+### R-20261218-29: Fact sheets for the next four Shorts (Loma, longest rainbow, Project Mohole, Kilauea footprints)
+- status: done
+- desk: jr-creature-motion-ai
+- question: which claims about each topic are supported by a primary page opened and read, with every data conflict from the scan settled or labelled disputed?
+- prior research checked: R-20261218-24 (scan round 2, search summaries only, conflicts listed at its end); idea notes in 03 Video Ideas; no fact sheet exists for these four.
+- output: YouTube Media/02 Research/R-20261218-29 Fact Sheets.md
+

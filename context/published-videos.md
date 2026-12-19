@@ -19,3 +19,6 @@ Source: local JIOS state.json, publish_status = published. Titles and public URL
 | VP-0013 | The Math Said Bees Can't Fly |  | https://youtube.com/shorts/wAmzSYyaLiw |
 | VP-0014 | Jump Through the Earth in 38 Minutes |  | https://youtube.com/shorts/lL5rj-ITZ6g |
 | VP-0015 | If the Sun Vanished, You Wouldn't Know for 8 Minutes |  | https://youtube.com/shorts/o263QqJNdOg |
+| VP-0017 | The Army Bombed a Lava Flow in 1935 |  | https://youtube.com/shorts/499-hRkcpbM |
+| VP-0018 | The Longest Echo in the World |  | https://youtube.com/shorts/0hDe0D0D3iE |
+| VP-0020 | The Longest Lightning Bolt Ever Recorded |  | https://youtube.com/shorts/zJu_ieKzobA |

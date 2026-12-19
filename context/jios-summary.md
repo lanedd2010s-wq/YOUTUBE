@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T18:59:39 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T19:59:49 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
@@ -8,19 +8,19 @@ Local state generated: 2026-12-18T18:59:39 (schema 3). Snapshot, may be stale; t
 - errors: 1
 - assigned: 1
 - jobs_running: 0
-- projects: 23
-- productions_active: 6
-- published: 15
-- research_total: 44
-- research_done: 32
+- projects: 27
+- productions_active: 7
+- published: 18
+- research_total: 47
+- research_done: 35
 - research_running: 0
 - editing: 0
 - qa_pending: 0
-- completed: 15
+- completed: 18
 - previews_pending: 0
 - health_errors: 0
 - health_warn: 3
-- integrity_errors: 1
+- integrity_errors: 4
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
@@ -39,7 +39,7 @@ Local state generated: 2026-12-18T18:59:39 (schema 3). Snapshot, may be stale; t
 none open (13 recent logged failures are resolved/verified)
 
 ## Research tasks
-Counts by status: done=32, stopped=10, open=1, blocked=1
+Counts by status: done=35, stopped=10, open=1, blocked=1
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -63,3 +63,6 @@ Counts by status: done=32, stopped=10, open=1, blocked=1
 - integrity warn: VP-0013: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0014: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0015: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0017: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0018: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0020: records gap: preview marked sent/approved but preview_file is missing
