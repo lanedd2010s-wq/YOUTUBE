@@ -510,21 +510,57 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 
 
 ### R-20261218-33: Long video A, the Thames Tunnel (1825 to 1843)
-- status: active
+- status: done
 - desk: jr-creature-anatomy
 - question: verified story beats, numbers, conflicts and reference pictures for a 9 to 11 minute video
 - prior research checked: R-20261218-32 shortlist item 5 (dinner under the river, 1827); VP-0022 covers the frozen Thames only
 - output: YouTube Media/02 Research/Long Videos/LV-01 Thames Tunnel Fact Sheet.md
 
 ### R-20261218-34: Long video B, Project Mohole (1957 to 1966)
-- status: active
+- status: done
 - desk: jr-creature-motion-ai
 - question: verified story beats, numbers, conflicts and reference pictures for a 9 to 11 minute video
 - prior research checked: R-20261218-29 Fact Sheets (VP-0027 section)
 - output: YouTube Media/02 Research/Long Videos/LV-02 Project Mohole Fact Sheet.md
 
+### R-20261218-39: Independent fact check of the LV-01 Thames Tunnel script
+- status: done
+- desk: fh-eggs
+- question: does every line of the narration and cards hold up
+- prior research checked: R-20261218-33 fact sheet
+- output: YouTube Media/_pipeline/long/LV-01/FACTCHECK2.md
+
+### R-20261218-40: Independent fact check of the LV-02 Project Mohole script
+- status: done
+- desk: fh-eggs
+- question: does every line of the narration and cards hold up
+- prior research checked: R-20261218-34 fact sheet
+- output: YouTube Media/_pipeline/long/LV-02/FACTCHECK2.md
+
+### R-20261218-38: Independent fact check of the LV-03 script
+- status: done
+- desk: fh-eggs
+- question: does every line of the LV-03 narration and cards hold up
+- prior research checked: R-20261218-35 fact sheet
+- output: YouTube Media/_pipeline/long/LV-03/FACTCHECK.md
+
+### R-20261218-37: Long-video sound and mix tool (production task, not research)
+- status: done
+- desk: fh-sound
+- question: build long_mix.py (voice chain, music, sound effects, -14 LUFS) for LV-01 to LV-03
+- prior research checked: none needed
+- output: YouTube Media/_pipeline/long_mix.py + mix.wav per video
+
+### R-20261218-36: LV-03 hotel sets (production task, not research)
+- status: done
+- desk: fh-blender (3D Props and Scenes)
+- question: build and test the Blender set module lv03_a.py for the long video LV-03
+- prior research checked: R-20261218-35 (LV-03 fact sheet)
+- output: YouTube Media/_pipeline/lv03_a.py + contact sheet in test/lv03_a
+
+
 ### R-20261218-35: Long video C, whole buildings moved in one piece (Brighton Beach Hotel 1888, Chicago raising 1850s and 1860s, Indiana Bell 1930)
-- status: active
+- status: done 2026-12-18 · fact sheet 35 facts (12 confirmed, 10 single, 13 disputed) with conflicts, must-not-say lines, beats and clips · 5 public-domain reference photos saved (Wikimedia 429 limit blocked 2 more, no PD Indiana picture found) · three risks listed in the sheet
 - desk: fh-events
 - question: verified story beats, numbers, conflicts and reference pictures for a 9 to 11 minute video
 - prior research checked: R-20261218-32 shortlist item 1 (hotel numbers conflict)
