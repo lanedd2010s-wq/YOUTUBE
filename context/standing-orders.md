@@ -118,3 +118,5 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 - 2026-12-18 command center: "Needs you" items for the owner live in `~/.claude/scripts/jios/spider/data/owner-todo.json`; remove an item once it is done.
 - 2026-12-18 20:45 ET owner: upload to YouTube WITHOUT the verification. Don't wait for it or keep asking. Uploads refused by the daily limit go up once it clears (about 24 hours after the last ones); never try to get around the limit.
 - 2026-12-18 map rule: any map shown in a video must use real coastline data (Natural Earth, public domain; example `_pipeline/vp0021_nz.json`), never hand-made blobs.
+
+- 2026-12-19: TikTok views fell to 0-4 from Dec 18 8 AM on; TikTok pace is one post a day until a post passes 50 views (details: YouTube Media/05 Production Pipeline/Posting Steps TikTok and Instagram.md). Roblox Studio tools switched off in Claude settings to save usage; undo: .claude/backups/roblox_mcp_20261219/restore.py.

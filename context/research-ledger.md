@@ -567,14 +567,14 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - output: YouTube Media/02 Research/Long Videos/LV-03 Moved Buildings Fact Sheet.md
 
 ### R-20261218-41: Next ten niche long-video topics, scored
-- status: active
+- status: done 2026-12-19
 - desk: Historical Research
 - question: which ten niche true stories would carry a 9 to 11 minute animated video, and what do existing YouTube videos on each look like?
 - prior research checked: R-32 shortlist (Video Ideas.md), LV-01 to LV-03 fact sheets
 - output: V\02 Research\Long Videos\Next Long Topics 2026-12-19.md
 
 ### R-20261218-42: Fact sheets for four shortlisted Shorts
-- status: active
+- status: done 2026-12-19
 - desk: Science, Discoveries and Inventions
 - question: verified facts, risks and picture references for Pele's hair, glacier mice (moss balls), the man in Daguerre's empty Paris street (1838), and dunes that push each other
 - prior research checked: R-32 shortlist (Video Ideas.md)
@@ -586,3 +586,94 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - question: what official YouTube settings and proven habits help a small Shorts channel's first 10-minute videos (related video link, end screens, chapters, verification-gated features, upload limits, first 30 seconds)?
 - prior research checked: R-30 hashtags, R-31 10K views
 - output: V\02 Research\Findings\R-43 First Long Videos.md
+
+### R-20261218-44: Why a new TikTok account suddenly gets zero views
+- status: done 2026-12-19
+- desk: jr-roblox-platform-intel
+- question: what official TikTok rules and checks explain posts going from about 110 views each to 0, and what to do
+- prior research checked: R-30, R-31
+- output: YouTube Media/02 Research/Findings/R-44 TikTok Zero Views.md
+
+### R-20261218-45: Long video fact sheet, Mount Washington 231 mph wind 1934
+- status: done 2026-12-19
+- desk: fh-plants
+- question: full sourced fact sheet for a 10-minute video
+- prior research checked: Next Long Topics 2026-12-19 (R-41)
+- output: YouTube Media/02 Research/Long Videos/LV-04 Mount Washington Fact Sheet.md
+
+### R-20261218-46: Long video fact sheet, Lawrence Hargrave lifted by box kites 1894
+- status: done 2026-12-19
+- desk: jr-creature-anatomy
+- question: full sourced fact sheet for a 10-minute video, settling the height (5 m or 15 m)
+- prior research checked: Next Long Topics 2026-12-19 (R-41)
+- output: YouTube Media/02 Research/Long Videos/LV-05 Hargrave Kites Fact Sheet.md
+
+### R-20261218-47: Long video fact sheet, the pitch drop experiment
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai
+- question: full sourced fact sheet for a 10-minute video, settling drop dates, viscosity and record status
+- prior research checked: Next Long Topics 2026-12-19 (R-41)
+- output: YouTube Media/02 Research/Long Videos/LV-06 Pitch Drop Fact Sheet.md
+
+### R-20261218-48: Lake Peigneur 1980 long-video fact sheet (LV-07)
+- status: done 2026-12-19 (partial: MSHA report not opened)
+- desk: jr-creature-anatomy
+- question: What is verified about the 20 November 1980 Lake Peigneur drilling accident, and can it carry a 10-minute video?
+- prior research checked: Next Long Topics 2026-12-19.md (R-41)
+- output: YouTube Media/02 Research/Long Videos/LV-07 Lake Peigneur Fact Sheet.md
+
+### R-20261218-49: Holmdel horn antenna and pigeons long-video fact sheet (LV-08)
+- status: done 2026-12-19 (partial pass)
+- desk: fh-eggs
+- question: What is verified about Penzias, Wilson, the pigeons and the 1964-65 discovery of the cosmic microwave background?
+- prior research checked: Next Long Topics 2026-12-19.md (R-41)
+- output: YouTube Media/02 Research/Long Videos/LV-08 Holmdel Horn Fact Sheet.md
+
+### R-20261218-50: LV-09 Weighing the Earth, Cavendish 1798
+- status: done 2026-12-19 (partial)
+- desk: science, discoveries and inventions
+- question: Verified fact sheet for a 9 to 11 minute video on Cavendish's 1797-98 experiment.
+- prior research checked: Next Long Topics 2026-12-19; Video Ideas shortlist (R-32). No fact sheet yet.
+- output: YouTube Media/02 Research/Long Videos/LV-09 Weighing the Earth Fact Sheet.md
+
+### R-20261218-51: LV-10 Kilauea 1924 explosions
+- status: done 2026-12-19 (partial)
+- desk: geography, world facts and incredible places
+- question: Verified fact sheet for a 9 to 11 minute video on the May 1924 explosions at Halemaumau.
+- prior research checked: Next Long Topics 2026-12-19; Video Ideas shortlist (R-32). No fact sheet yet.
+- output: YouTube Media/02 Research/Long Videos/LV-10 Kilauea 1924 Fact Sheet.md
+
+### R-20261218-52: LV-02 Mohole, independent check of unverified dates
+- status: done 2026-12-19
+- desk: fh-eggs
+- question: Are the AMSOC founding, March 1957 origin and AMSOC ending dates in the LV-02 script right?
+- prior research checked: R-34, long/LV-02/FACTCHECK.md and FACTCHECK2.md
+- output: YouTube Media/02 Research/Long Videos/LV-02 Date Check.md
+
+### R-20261218-53: LV-11 How the Leaning Tower of Pisa was straightened, 1990-2001
+- status: done 2026-12-19
+- desk: fh-plants
+- question: What was done, what nearly went wrong, and which numbers are safe?
+- prior research checked: R-41 topic list
+- output: YouTube Media/02 Research/Long Videos/LV-11 Pisa Tower Rescue Fact Sheet.md
+
+### R-20261218-54: LV-12 The man in the empty Paris street (Daguerre, 1838)
+- status: done 2026-12-19
+- desk: jr-creature-anatomy
+- question: Is there a sourced 9-11 minute story in Daguerre's Boulevard du Temple picture, and which claims are safe?
+- prior research checked: R-42 short fact sheet (Daguerre Boulevard du Temple 1838)
+- output: YouTube Media/02 Research/Long Videos/LV-12 Daguerre Street Fact Sheet.md
+
+### R-20261218-55: Glacier mice long-video fact sheet
+- status: done 2026-12-19
+- desk: jr-creature-motion-ai (Science)
+- question: Is there enough verified material for a 10-minute video on glacier mice (moss balls that move as a herd), and what is still unknown?
+- prior research checked: V\02 Research\Shorts Fact Sheets\ (Glacier Mice, R-42); Next Long Topics 2026-12-19 (R-41)
+- output: V\02 Research\Long Videos\LV-13 Glacier Mice Fact Sheet.md
+
+### R-20261218-56: The town that put up mirrors to get winter sun (Rjukan, Norway)
+- status: active
+- desk: fh-plants (Places)
+- question: Is there enough verified material for a 10-minute video on Rjukan's 2013 sun mirrors, the 1913 idea, the 1928 cable car and Viganella's 2006 mirror?
+- prior research checked: Next Long Topics 2026-12-19 (R-41); Video Ideas.md
+- output: V\02 Research\Long Videos\LV-14 Rjukan Sun Mirrors Fact Sheet.md
