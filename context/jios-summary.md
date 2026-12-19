@@ -1,10 +1,10 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-18T21:59:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-18T22:59:39 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 54
-- active: 1
-- idle: 52
+- active: 0
+- idle: 53
 - errors: 0
 - assigned: 1
 - jobs_running: 0
@@ -29,7 +29,7 @@ Local state generated: 2026-12-18T21:59:40 (schema 3). Snapshot, may be stale; t
 | Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
-| Visual Production | jr-creature-art-direction | 9 | 1 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 0 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
 | Quality Assurance | cv-qa | 6 | 0 | 0 |
 | Analytics & Performance | jr-economy-monetization-research | 5 | 0 | 0 |
