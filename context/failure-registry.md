@@ -106,7 +106,7 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - Fix: clamp px/py to [0, src-size] before resize
 - Prevention: always clamp drift offsets against zoom margin; caption-over-body checks need a Blender bbox pass, not eyeballing
 - Verification / regression test: full comp ran 1276 frames
-- Status: Completed
+- Status: Verified
 - Incident ID: F-008
 - Department: not recorded
 - Agent/Service: not recorded
