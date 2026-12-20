@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-20T12:57:41 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-20T13:57:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
@@ -9,18 +9,18 @@ Local state generated: 2026-12-20T12:57:41 (schema 3). Snapshot, may be stale; t
 - assigned: 1
 - jobs_running: 0
 - projects: 35
-- productions_active: 9
-- published: 23
-- research_total: 101
-- research_done: 86
+- productions_active: 8
+- published: 24
+- research_total: 102
+- research_done: 87
 - research_running: 2
 - editing: 0
 - qa_pending: 0
-- completed: 23
+- completed: 24
 - previews_pending: 0
 - health_errors: 0
 - health_warn: 1
-- integrity_errors: 4
+- integrity_errors: 5
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
@@ -39,7 +39,7 @@ Local state generated: 2026-12-20T12:57:41 (schema 3). Snapshot, may be stale; t
 - F-014 Technical Infrastructure / JIOS server not answering on 8765 after restart [Open] 2026-12-19 18:42
 
 ## Research tasks
-Counts by status: done=86, stopped=10, open=2, blocked=1, running=2
+Counts by status: done=87, stopped=10, open=2, blocked=1, running=2
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -61,3 +61,4 @@ Counts by status: done=86, stopped=10, open=2, blocked=1, running=2
 - integrity warn: VP-0023: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0024: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0025: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0028: records gap: preview marked sent/approved but preview_file is missing

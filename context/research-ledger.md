@@ -885,3 +885,11 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - prior research checked: Daily Study 2026-12-18 and 2026-12-19; Technique Library; Watched Shorts 2026-12-20; none of the 4 video IDs were in the vault.
 - deliverable · priority: 02 Research/Daily Study/Daily Study 2026-12-20.md · high.
 - status: done 2026-12-20 · 4 new techniques T-0034..T-0037 + evidence log; audio and smoothness not measured
+
+### R-20261220-02: Accounts and videos on TikTok, Instagram and YouTube, with sound
+- question / decision it feeds: owner directive 2026-12-20 - which accounts, topics and sound pull in views across platforms.
+- lead: Jarvis · supporting: none
+- scope owned: 17 videos listened to (5 TikTok, 8 Instagram, 4 YouTube), 5 Instagram accounts ranked by real plays, our 3 latest videos compared.
+- prior research checked: Watched Shorts 2026-12-20; Top Animators and Styles 2026-12-19; Story Formats Plan 2026-12-20.
+- deliverable · priority: YouTube Media/02 Research/Findings/Cross-Platform Accounts With Sound 2026-12-20.md · high.
+- status: done 2026-12-20 · ideas checked for crowding on YouTube only; patterns, not proof
