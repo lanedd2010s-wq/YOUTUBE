@@ -135,6 +135,7 @@ Session memory lives in per-session scratch folders and is deleted with the sess
 
 - **Upgrade (owner, 2026-12-19 evening):**
   - **One-pass ready:** run `~/.claude/scripts/ready-gate/ready_gate.py <ID>` once; READY means publish, NOT READY means fix exactly what it lists. No repeated re-checking.
+  - **Arm speed check before any render:** run `_pipeline\gesture_speed.py <template or shots.json>` (1 s, free). Gestures stretch to the shot length; a short shot with "wave" (under 2.05 s), "point" or "think" (under 1.2 s) fails the JITTER gate after the whole render. Use talk or shrug there.
   - **Topics:** choose from `YouTube Media/11 Strategy/Winning Topics.md` (our own results) first, with niche tags. **Uploads:** `YouTube Media/05 Production Pipeline/Upload Routes.md`. Long videos of 9 to 10 minutes are wanted; the owner is making custom thumbnails.
   - **Storage:** the PC must stay under 380 GB used. `~/.claude/scripts/storage-guard/storage_guard.py` checks hourly. If it goes over, delete older things JARVIS doesn't need, never the owner's. Deleting is ON (owner OK in chat, 2026-12-19): over 380 GB it permanently removes only the leftovers in its fixed list. Off switch: delete `ARMED.json` beside the script. Never widen the list without asking the owner.
   - **Usage:** `~/.claude/scripts/usage-engine/usage_engine.py --gate` decides the pace (PRODUCE, PACE, RESEARCH, SAVE). Department: `01 Agents/Departments/Usage Reactor.md`.

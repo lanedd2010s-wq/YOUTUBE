@@ -134,3 +134,16 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - Prevention: not recorded
 - Status: Open
 - Signature: service-down:jios-server
+
+- Date: 2026-12-19 20:32
+- Department: Visual Production
+- Agent/Service: shortbuild.py templates
+- Description: VP-0028 and VP-0029 failed the JITTER gate after a full render
+- Severity: Medium
+- Root cause: gestures stretch to the shot length, so "point" in a 1.1 s shot and "wave" in a 1.5 s shot move the arm faster than 12 deg per frame
+- Repair assignment: Jarvis
+- Repair procedure: change the gesture in the template (talk or shrug), move only that shot's frames away, queue the job again
+- Verification result: arm speed calculated at 6.6 and 4.3 deg per frame; re-render pending
+- Prevention: before queueing any Short or long video run `_pipeline\gesture_speed.py <template or shots.json>` (1 s, no cost). Shortest safe shots at 30 fps: wave 2.05 s, point and think 1.2 s, talk 0.65 s, shrug 0.55 s
+- Status: Repair in progress
+- Signature: jitter-gate:short-shot-gesture
