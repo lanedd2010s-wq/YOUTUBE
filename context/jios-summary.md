@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-20T15:57:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-20T16:57:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
@@ -9,18 +9,18 @@ Local state generated: 2026-12-20T15:57:40 (schema 3). Snapshot, may be stale; t
 - assigned: 1
 - jobs_running: 0
 - projects: 35
-- productions_active: 8
-- published: 24
+- productions_active: 7
+- published: 25
 - research_total: 102
 - research_done: 87
 - research_running: 2
 - editing: 0
 - qa_pending: 0
-- completed: 24
+- completed: 25
 - previews_pending: 0
 - health_errors: 0
 - health_warn: 1
-- integrity_errors: 5
+- integrity_errors: 6
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
@@ -62,3 +62,4 @@ Counts by status: done=87, stopped=10, open=2, blocked=1, running=2
 - integrity warn: VP-0024: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0025: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0028: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0029: records gap: preview marked sent/approved but preview_file is missing
