@@ -1,26 +1,26 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T18:58:49 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-19T19:58:56 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
-- active: 1
-- idle: 67
+- active: 0
+- idle: 68
 - errors: 0
 - assigned: 1
 - jobs_running: 0
 - projects: 29
-- productions_active: 5
-- published: 21
+- productions_active: 3
+- published: 23
 - research_total: 99
 - research_done: 85
 - research_running: 2
 - editing: 0
 - qa_pending: 0
-- completed: 21
+- completed: 23
 - previews_pending: 0
 - health_errors: 0
 - health_warn: 1
-- integrity_errors: 2
+- integrity_errors: 4
 
 ## Departments
 | Department | Lead | Agents | Active | Errors |
@@ -29,7 +29,7 @@ Local state generated: 2026-12-19T18:58:49 (schema 3). Snapshot, may be stale; t
 | Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
-| Visual Production | jr-creature-art-direction | 9 | 1 | 0 |
+| Visual Production | jr-creature-art-direction | 9 | 0 | 0 |
 | Post-Production & Audio | fh-fsx | 3 | 0 | 0 |
 | Quality Assurance | cv-qa | 8 | 0 | 0 |
 | Analytics & Performance | jr-economy-monetization-research | 6 | 0 | 0 |
@@ -58,3 +58,5 @@ Counts by status: done=85, stopped=10, open=1, blocked=1, running=2
 ## Health and integrity (warn only)
 - integrity warn: VP-0021: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0023: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0024: records gap: preview marked sent/approved but preview_file is missing
+- integrity warn: VP-0025: records gap: preview marked sent/approved but preview_file is missing

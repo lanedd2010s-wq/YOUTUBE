@@ -24,3 +24,5 @@ Source: local JIOS state.json, publish_status = published. Titles and public URL
 | VP-0020 | The Longest Lightning Bolt Ever Recorded |  | https://youtube.com/shorts/zJu_ieKzobA |
 | VP-0021 | The Weather Powers This 1864 Clock |  | https://youtube.com/shorts/Sb03YeaZ2oQ |
 | VP-0023 | Einstein's Tea Leaf Paradox |  | https://youtube.com/shorts/vJQvXTZlKlM |
+| VP-0024 | The Town That Warmed 103 Degrees in 23 Hours |  | https://youtube.com/shorts/VsMCnwL8F_c |
+| VP-0025 | The Rainbow That Lasted Almost 9 Hours |  | https://youtube.com/shorts/xUDkifjKwWQ |
