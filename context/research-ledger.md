@@ -876,3 +876,12 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
   - deliverable: ranked list of formats and niche topics with links and measured views against each channel's own median, and at least one idea of ours per format
   - build into the system: add the chosen formats to [[Creative Formats and Categories]], and the topics to [[Winning Topics]] (outside the AUTO block) and [[Video Ideas]]
   - invented stories are allowed under the creative license in [[Standing Orders]]; real-world topics stay factual
+
+
+### R-20261220-01: Daily expert Shorts study (frame by frame), day 3
+- question / decision it feeds: owner directive 2026-12-18 - daily YouTube expert study, permanent.
+- lead: Jarvis · supporting: none
+- scope owned: 4 Shorts (Primate Economics, SyncNexis Anatomy, The Hidden Comet, Branch Education), 15-point frame review, daily note, Technique Library additions.
+- prior research checked: Daily Study 2026-12-18 and 2026-12-19; Technique Library; Watched Shorts 2026-12-20; none of the 4 video IDs were in the vault.
+- deliverable · priority: 02 Research/Daily Study/Daily Study 2026-12-20.md · high.
+- status: done 2026-12-20 · 4 new techniques T-0034..T-0037 + evidence log; audio and smoothness not measured

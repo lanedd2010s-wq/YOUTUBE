@@ -49,4 +49,4 @@ aliases: [YouTube Media HQ]
 ## Control room (2026-12-19)
 - Team board, every agent live: http://localhost:8765/spider/team.html
 - [[HQ Structure 2026-12-19]] · [[Winning Topics]] · [[Upload Routes]] · [[Usage Report]] · [[Revenue Path]]
-- Final check for every video: `ready_gate.py <ID>`. Accounts: YouTube and Instagram; TikTok paused.
+- Final check for every video: `ready_gate.py <ID>`. Daily caps (owner, 2026-12-20): TikTok max 3 a day, Instagram max 3 a day (3 hours apart), YouTube max 4 a day (2 Shorts + 2 long; on hold until the owner settles it).

@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-20T09:57:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-20T10:57:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
@@ -11,8 +11,8 @@ Local state generated: 2026-12-20T09:57:40 (schema 3). Snapshot, may be stale; t
 - projects: 35
 - productions_active: 9
 - published: 23
-- research_total: 100
-- research_done: 85
+- research_total: 101
+- research_done: 86
 - research_running: 2
 - editing: 0
 - qa_pending: 0
@@ -39,7 +39,7 @@ Local state generated: 2026-12-20T09:57:40 (schema 3). Snapshot, may be stale; t
 - F-014 Technical Infrastructure / JIOS server not answering on 8765 after restart [Open] 2026-12-19 18:42
 
 ## Research tasks
-Counts by status: done=85, stopped=10, open=2, blocked=1, running=2
+Counts by status: done=86, stopped=10, open=2, blocked=1, running=2
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
