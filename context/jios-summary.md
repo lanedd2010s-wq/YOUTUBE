@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T23:59:12 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-20T00:59:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
@@ -13,7 +13,7 @@ Local state generated: 2026-12-19T23:59:12 (schema 3). Snapshot, may be stale; t
 - published: 23
 - research_total: 100
 - research_done: 85
-- research_running: 3
+- research_running: 2
 - editing: 0
 - qa_pending: 0
 - completed: 23
@@ -39,7 +39,7 @@ Local state generated: 2026-12-19T23:59:12 (schema 3). Snapshot, may be stale; t
 - F-014 Technical Infrastructure / JIOS server not answering on 8765 after restart [Open] 2026-12-19 18:42
 
 ## Research tasks
-Counts by status: done=85, stopped=10, open=1, blocked=1, running=3
+Counts by status: done=85, stopped=10, open=2, blocked=1, running=2
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -54,7 +54,7 @@ Counts by status: done=85, stopped=10, open=1, blocked=1, running=3
 - R-20261218-20 [blocked] Niche topic scan #2 (refill idea pool)
 - R-20261219-03 [running] Production build task (not research): finish the VP-0024 scenes
 - R-20261219-04 [running] Production build task (not research): finish the VP-0025 and VP-0026 scenes
-- R-20261219-05 [running] What topics do the top animation channels cover that we do not?
+- R-20261219-05 [open] What topics do the top animation channels cover that we do not?
 
 ## Health and integrity (warn only)
 - integrity warn: VP-0021: records gap: preview marked sent/approved but preview_file is missing

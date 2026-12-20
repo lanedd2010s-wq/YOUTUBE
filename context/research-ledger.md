@@ -866,4 +866,12 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - scope owned: top animation channels (storytelling and explainer), their best topics against their own median, which fit us, "In this town, everyone..." style videos · excluded: changing our animation style, copying scripts or art
 - prior research checked: YouTube Trends 2026-12-19 (science explainers only), R-20261216-13 (8-channel teardown), REF-0001 (owner's reference)
 - deliverable · priority: ranked topic list with links and measured views, 3 or more ideas for us · high (owner asked 2026-12-19)
-- status: in progress (started 2026-12-19 late evening). Owner widened it: animator styles, community habits, comments, hashtags, titles, top Shorts, and topics beyond science. Run by three general-purpose agents because the named desks cannot use TubeAlfred. First pass: [[Top Shorts Seed List 2026-12-19]]
+- status: part 1 and part 2 delivered 2026-12-20 (part 2 below); part 1 gaps listed in [[Top Animators and Shorts Plan 2026-12-20]] (started 2026-12-19 late evening). Owner widened it: animator styles, community habits, comments, hashtags, titles, top Shorts, and topics beyond science. Run by three general-purpose agents because the named desks cannot use TubeAlfred. First pass: [[Top Shorts Seed List 2026-12-19]]
+- **part 2 (owner, 2026-12-20) · priority: high · status: delivered 2026-12-20:**
+  - result: [[Story Formats Plan 2026-12-20]] (12 formats ranked, one idea each), from [[Hypothetical Formats 2026-12-20]] and [[Niche Story Formats 2026-12-20]]. Gaps: only 3 Shorts channels measured for hypotheticals, some formats have no channel median, almost no video watched to the end
+  - question: which hypothetical and niche story formats beyond "In this town, everyone..." should we make?
+  - start from the owner's examples: "What would happen if this happened in your life", "What would happen if X came", "What would happen if X happened"; then find more formats and niche topics like these
+  - prior research to check first: [[Top Animators and Shorts Plan 2026-12-20]], so nothing is researched twice
+  - deliverable: ranked list of formats and niche topics with links and measured views against each channel's own median, and at least one idea of ours per format
+  - build into the system: add the chosen formats to [[Creative Formats and Categories]], and the topics to [[Winning Topics]] (outside the AUTO block) and [[Video Ideas]]
+  - invented stories are allowed under the creative license in [[Standing Orders]]; real-world topics stay factual

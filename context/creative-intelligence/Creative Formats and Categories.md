@@ -18,9 +18,26 @@ Owner directive 2026-12-17: VIBEANIMATIONS must not repeat the same kind of vide
 
 **F experiment to try (owner, 2026-12-19): "In this town, everyone..."** A place with one strange rule, the catch, quick cases, then the true reason. Our animation style stays. See [[REF-0001 In This Town Everyone]].
 
+**More formats to try (R-20261219-05 part 2, 2026-12-20).** Evidence, limits and one idea each: [[Story Formats Plan 2026-12-20]]. Use the code in the idea's `category`.
+
+| Order | Format | Code |
+|---|---|---|
+| 1 | "What if you...?" one danger, happening to you | A |
+| 2 | "How your X becomes Y-proof", an escalating build | F |
+| 3 | Strange real place or build, in 3D | E |
+| 4 | "Why did he...?" odd history | E |
+| 5 | "The scam that made everyone..." | E if real, F if invented |
+| 6 | "In this world, [rule]" | F |
+| 7 | "Every hour, it gets bigger" | A |
+| 8 | "What if X came?" | A |
+| 9 | "I..." odd first-person story | F |
+| 10 | "He did this odd thing for years" | E |
+| 11 | "Nobody was allowed to..." | F |
+| 12 | "Day 1, Day 2..." | F |
+
 ## Rules
 1. **Rotation:** never two videos in a row from the same category. Log the category in each project note.
-2. **Hypotheticals still have verified numbers.** The premise is impossible, the consequences are not: every number on screen comes from real physics/biology, with the source or calculation kept in the research brief and shown on screen only when genuinely necessary (checked by fh-eggs at pipeline step 17). Old text: "Hypotheticals still have receipts ... with a source or a shown calculation"; changed 2026-12-18 (owner: no on-screen sources by default). Speculation is said as speculation ("scientists think", "roughly").
+2. **Real-world claims in hypotheticals still have verified numbers.** Invented stories, places and rules may be made up (creative license, 2026-12-20, [[Standing Orders]]) and are never presented as true. Every number given as real comes from real physics/biology, with the source or calculation kept in the research brief and shown on screen only when genuinely necessary (checked by fh-eggs at pipeline step 17). Old text: "Hypotheticals still have receipts ... with a source or a shown calculation"; changed 2026-12-18 (owner: no on-screen sources by default). Speculation is said as speculation ("scientists think", "roughly").
 3. **No forcing.** If an idea needs a different structure than [[Shorts Format Spec]], write the structure in the project note and record it here as an F-format experiment.
 4. **Brand stays:** stylized 3D cartoon, the locked mascot ([[Mascot Identity System]]), original work only.
 5. **Learn from peers by principle, not copy:** break a successful video into hook, structure, pacing, visual device and payoff (VI observation notes), adapt the principle, never the script, names, art or music.
