@@ -1,19 +1,19 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-19T17:58:09 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-19T18:58:49 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
-- active: 2
-- idle: 66
+- active: 1
+- idle: 67
 - errors: 0
 - assigned: 1
 - jobs_running: 0
-- projects: 27
-- productions_active: 3
+- projects: 29
+- productions_active: 5
 - published: 21
 - research_total: 99
-- research_done: 84
-- research_running: 3
+- research_done: 85
+- research_running: 2
 - editing: 0
 - qa_pending: 0
 - completed: 21
@@ -26,7 +26,7 @@ Local state generated: 2026-12-19T17:58:09 (schema 3). Snapshot, may be stale; t
 | Department | Lead | Agents | Active | Errors |
 |---|---|---|---|---|
 | Executive Office | jarvis | 1 | 0 | 0 |
-| Research | jr-research-coordinator | 8 | 1 | 0 |
+| Research | jr-research-coordinator | 8 | 0 | 0 |
 | YouTube Intelligence & Strategy | fh-researcher | 7 | 0 | 0 |
 | Editorial | cv-design | 4 | 0 | 0 |
 | Visual Production | jr-creature-art-direction | 9 | 1 | 0 |
@@ -36,10 +36,10 @@ Local state generated: 2026-12-19T17:58:09 (schema 3). Snapshot, may be stale; t
 | Technical Infrastructure | cv-dev | 9 | 0 | 0 |
 
 ## Failures not yet verified/completed
-none open (13 recent logged failures are resolved/verified)
+- F-014 Technical Infrastructure / JIOS server not answering on 8765 after restart [Open] 2026-12-19 18:42
 
 ## Research tasks
-Counts by status: done=84, stopped=10, open=1, blocked=1, running=3
+Counts by status: done=85, stopped=10, open=1, blocked=1, running=2
 - R-20261216-04 [stopped] Break Cars: what makes top simulators studio-grade + rebirth/bag/upgrade loops
 - R-20261216-05 [stopped] Break Cars: Luau architecture, shared-lane multiplayer, destruction tech, phone budgets
 - R-20261216-06 [stopped] Break Cars: egg area, pets, odds, upgrades and fair monetization
@@ -52,7 +52,6 @@ Counts by status: done=84, stopped=10, open=1, blocked=1, running=3
 - R-20261218-07 [stopped] VP-0017 fact sheet: How deep is the ocean really (Challenger Deep)
 - R-20261218-08 [stopped] VP-0018 fact sheet: every building that was ever the tallest in the world
 - R-20261218-20 [blocked] Niche topic scan #2 (refill idea pool)
-- R-20261219-02 [running] Fact re-check of the final scripts for VP-0024, VP-0025 and VP-0026
 - R-20261219-03 [running] Production build task (not research): finish the VP-0024 scenes
 - R-20261219-04 [running] Production build task (not research): finish the VP-0025 and VP-0026 scenes
 

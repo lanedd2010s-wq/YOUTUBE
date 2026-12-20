@@ -118,3 +118,19 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - **Cause:** every `vibe-production-foreman` run since 2026-12-19 02:14 UTC started in ask-first permission mode. Its first PowerShell command waited about 49 minutes for an approval nobody gave, then the run was cut off. Seven runs affected. The two daily tasks run in auto mode and work.
 - **Fix (owner only):** set the task's permission mode to Auto in the app and stop the waiting run. Agents must not change permission modes or approve prompts.
 - **Prevent:** when a scheduled task shows "stopped" or "needs input" twice, check its permission mode first.
+
+### F-014 Technical Infrastructure / JIOS server not answering on 8765 after restart
+- Incident ID: F-014
+- Timestamp: 2026-12-19 18:42
+- Date: 2026-12-19 18:42
+- Department: Technical Infrastructure
+- Agent/Service: jios-server
+- Description: JIOS server not answering on 8765 after restart
+- Severity: High
+- Root cause: not yet determined (keepalive could not bring it back within 30 s)
+- Repair assignment: cv-dev
+- Repair procedure: run jios-keepalive.ps1 in a console and read the error; check the "Jarvis Command Centre" scheduled task
+- Verification result: not recorded
+- Prevention: not recorded
+- Status: Open
+- Signature: service-down:jios-server

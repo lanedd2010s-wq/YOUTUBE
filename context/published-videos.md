@@ -22,3 +22,5 @@ Source: local JIOS state.json, publish_status = published. Titles and public URL
 | VP-0017 | The Army Bombed a Lava Flow in 1935 |  | https://youtube.com/shorts/499-hRkcpbM |
 | VP-0018 | The Longest Echo in the World |  | https://youtube.com/shorts/0hDe0D0D3iE |
 | VP-0020 | The Longest Lightning Bolt Ever Recorded |  | https://youtube.com/shorts/zJu_ieKzobA |
+| VP-0021 | The Weather Powers This 1864 Clock |  | https://youtube.com/shorts/Sb03YeaZ2oQ |
+| VP-0023 | Einstein's Tea Leaf Paradox |  | https://youtube.com/shorts/vJQvXTZlKlM |
