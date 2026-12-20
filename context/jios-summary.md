@@ -1,5 +1,5 @@
 # JIOS state summary (exported from local state.json)
-Local state generated: 2026-12-20T01:59:40 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
+Local state generated: 2026-12-20T02:58:06 (schema 3). Snapshot, may be stale; the local PC is the source of truth.
 
 ## Totals
 - agents: 69
@@ -57,6 +57,7 @@ Counts by status: done=85, stopped=10, open=2, blocked=1, running=2
 - R-20261219-05 [open] What topics do the top animation channels cover that we do not?
 
 ## Health and integrity (warn only)
+- health warn:  / 
 - integrity warn: VP-0021: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0023: records gap: preview marked sent/approved but preview_file is missing
 - integrity warn: VP-0024: records gap: preview marked sent/approved but preview_file is missing
