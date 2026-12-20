@@ -143,7 +143,23 @@ Searchable record of root causes and prevention. Add entries with `~/.claude/scr
 - Root cause: gestures stretch to the shot length, so "point" in a 1.1 s shot and "wave" in a 1.5 s shot move the arm faster than 12 deg per frame
 - Repair assignment: Jarvis
 - Repair procedure: change the gesture in the template (talk or shrug), move only that shot's frames away, queue the job again
-- Verification result: arm speed calculated at 6.6 and 4.3 deg per frame; re-render pending
+- Verification result: arm speed calculated at 6.6 and 4.3 deg per frame; both Shorts re-rendered and READY, 20 of 20 checks, at 20:49
 - Prevention: before queueing any Short or long video run `_pipeline\gesture_speed.py <template or shots.json>` (1 s, no cost). Shortest safe shots at 30 fps: wave 2.05 s, point and think 1.2 s, talk 0.65 s, shrug 0.55 s
-- Status: Repair in progress
+- Status: Repaired
 - Signature: jitter-gate:short-shot-gesture
+
+### F-015 Long-form Studio / LV-06a clip failed pace gate; host face hidden in tall clips
+- Incident ID: F-015
+- Timestamp: 2026-12-19 21:07
+- Date: 2026-12-19 21:07
+- Department: Long-form Studio
+- Agent/Service: long clip pipeline
+- Description: LV-06a clip failed pace gate; host face hidden in tall clips
+- Severity: Medium
+- Root cause: Neighbouring shots shared one green wall, so only 3 cuts counted. In 9:16 the host stands behind his table model and its back wall hides his face.
+- Repair assignment: not recorded
+- Repair procedure: Clip-only shot lists from _pipeline\clip_shots.py; 503 frames rendered again
+- Verification result: LV-06a 12 of 12 checks, 12.4 cuts a minute, frames viewed
+- Prevention: Run _pipeline\clip_cut_check.py before rendering a clip; host alone (set None) in clips
+- Status: Verified
+- Signature: long-clip:pace-and-hidden-host
