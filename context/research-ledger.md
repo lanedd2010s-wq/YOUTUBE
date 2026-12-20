@@ -868,7 +868,8 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - deliverable · priority: ranked topic list with links and measured views, 3 or more ideas for us · high (owner asked 2026-12-19)
 - status: part 1 and part 2 delivered 2026-12-20 (part 2 below); part 1 gaps listed in [[Top Animators and Shorts Plan 2026-12-20]] (started 2026-12-19 late evening). Owner widened it: animator styles, community habits, comments, hashtags, titles, top Shorts, and topics beyond science. Run by three general-purpose agents because the named desks cannot use TubeAlfred. First pass: [[Top Shorts Seed List 2026-12-19]]
 - **part 2 (owner, 2026-12-20) · priority: high · status: delivered 2026-12-20:**
-  - result: [[Story Formats Plan 2026-12-20]] (12 formats ranked, one idea each), from [[Hypothetical Formats 2026-12-20]] and [[Niche Story Formats 2026-12-20]]. Gaps: only 3 Shorts channels measured for hypotheticals, some formats have no channel median, almost no video watched to the end
+  - result: [[Story Formats Plan 2026-12-20]] (12 formats ranked, one idea each), from [[Hypothetical Formats 2026-12-20]] and [[Niche Story Formats 2026-12-20]]. Gaps: only 3 Shorts channels measured for hypotheticals, some formats have no channel median
+  - follow-up 2026-12-20 (Jarvis): 17 Shorts watched, [[Watched Shorts 2026-12-20]]; six videos scripted, [[Wave Plan 2026-12-20]]; three new fact sheets (shower curtain, snow rollers, Moon gravity house)
   - question: which hypothetical and niche story formats beyond "In this town, everyone..." should we make?
   - start from the owner's examples: "What would happen if this happened in your life", "What would happen if X came", "What would happen if X happened"; then find more formats and niche topics like these
   - prior research to check first: [[Top Animators and Shorts Plan 2026-12-20]], so nothing is researched twice
