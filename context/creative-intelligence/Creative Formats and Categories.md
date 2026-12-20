@@ -16,6 +16,8 @@ Owner directive 2026-12-17: VIBEANIMATIONS must not repeat the same kind of vide
 | E | Surprising facts and mysteries | Misunderstood facts, odd history, strange phenomena | Myth-buster with verified facts (old text: "with receipts"; no on-screen sources by default, 2026-12-18) | records, disasters (our VP-0001..0005 base) |
 | F | Experimental formats | Comparisons, challenges, new structures | Host or contestant | animated to-scale race, "one rule" challenge |
 
+**F experiment to try (owner, 2026-12-19): "In this town, everyone..."** A place with one strange rule, the catch, quick cases, then the true reason. Our animation style stays. See [[REF-0001 In This Town Everyone]].
+
 ## Rules
 1. **Rotation:** never two videos in a row from the same category. Log the category in each project note.
 2. **Hypotheticals still have verified numbers.** The premise is impossible, the consequences are not: every number on screen comes from real physics/biology, with the source or calculation kept in the research brief and shown on screen only when genuinely necessary (checked by fh-eggs at pipeline step 17). Old text: "Hypotheticals still have receipts ... with a source or a shown calculation"; changed 2026-12-18 (owner: no on-screen sources by default). Speculation is said as speculation ("scientists think", "roughly").

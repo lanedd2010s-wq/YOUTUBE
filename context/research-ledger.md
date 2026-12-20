@@ -859,3 +859,11 @@ Sources: [[Source Index]] Â· Findings: `Findings/<research_id> <agent>.md`
 - prior research checked: R-20261218-29 Fact Sheets sections 2 and 4 (source of the scripts); no new research needed
 - deliverable · priority: scene files ready to queue, defect list · high
 - status: in progress 2026-12-19
+
+### R-20261219-05: What topics do the top animation channels cover that we do not?
+- question / decision it feeds: which new topics and story formats to add to Winning Topics and Video Ideas
+- lead: yt-winning-topics · supporting: jr-channel-benchmarks
+- scope owned: top animation channels (storytelling and explainer), their best topics against their own median, which fit us, "In this town, everyone..." style videos · excluded: changing our animation style, copying scripts or art
+- prior research checked: YouTube Trends 2026-12-19 (science explainers only), R-20261216-13 (8-channel teardown), REF-0001 (owner's reference)
+- deliverable · priority: ranked topic list with links and measured views, 3 or more ideas for us · high (owner asked 2026-12-19)
+- status: in progress (started 2026-12-19 late evening). Owner widened it: animator styles, community habits, comments, hashtags, titles, top Shorts, and topics beyond science. Run by three general-purpose agents because the named desks cannot use TubeAlfred. First pass: [[Top Shorts Seed List 2026-12-19]]
